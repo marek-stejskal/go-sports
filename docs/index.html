@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Men vs. Women at the Olympics — objective individual events, Olympics since 2020</title>
-<meta name="description" content="Simple charts comparing men's and women's performances at Olympic Games since 2020 in objective individual sports with identical conditions (same distance + format, no relays/teams/versus/judging). One dot = one athlete, time or distance, medals marked.">
+<title>Men vs. Women at the Olympics — objective individual events, Olympics since 2000</title>
+<meta name="description" content="Simple charts comparing men's and women's performances at Olympic Games since 2000 in objective individual sports with identical conditions (same distance + format, no relays/teams/versus/judging). One dot = one athlete, time or distance, medals marked.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
   <h1>Men vs. Women at the Olympics</h1>
   <p class="sub">
     Objective performance = <strong>time in seconds</strong> or <strong>distance in metres</strong>, no judges' scores, no teams.
-    Objective individual events, identical conditions for men and women, <strong>Olympic Games since 2020</strong>. Pick a discipline.
+    Objective individual events, identical conditions for men and women, <strong>Olympic Games since 2000</strong>. Pick a discipline.
     Each dot is one athlete; the axis shows their best result at those Games.
   </p>
 </header>
@@ -54,10 +54,13 @@
     ring</strong> (<span class="m-gold">gold</span>, <span class="m-silver">silver</span>, <span class="m-bronze">bronze</span>)
     separately per sex; hover any mark for name, country, year, Games, result, medal. The <em>overlap</em> statistic above
     says what share of women falls inside the men's range.</p>
-    <p><strong>Two kinds of measure.</strong> Running &amp; swimming events are <em>time in seconds</em> (<strong>lower is
-    better</strong>, the better value sits lower on timed charts); field events (jumps/throws: long jump, triple jump,
-    high jump, pole vault, shot put, discus, hammer, javelin) are <em>distance in metres</em> (<strong>higher is better</strong>,
-    the better value sits higher). The axis label always says which. <strong>Each event uses exactly one metric</strong>
+    <p><strong>Two kinds of measure, one unified direction.</strong> Running &amp; swimming events are <em>time in
+    seconds</em> (less = better); field events (jumps/throws: long jump, triple jump, high jump, pole vault, shot put,
+    discus, hammer, javelin) are <em>distance in metres</em> (more = better naturally, <strong>but for time itself less
+    is better</strong>). To remove that inconsistency, the performance axis is <strong>always oriented so that "better"
+    is at the BOTTOM</strong> ("better at bottom"). <strong>Numbers stay honest</strong>: metres in metres, seconds in
+    seconds, nothing converted to the other; the raw value is always in the tooltip and statistics. (Distribution views
+    - histogram/ECDF - keep their own counting axis; see below.) <strong>Each event uses exactly one metric</strong>
     (e.g. discus = metres, never time); results are taken from the source as recorded.</p>
 
     <p><strong>Outliers excluded.</strong> To keep charts readable, extreme outliers are trimmed per discipline and sex
@@ -93,13 +96,13 @@
           classes. Combined events (decathlon/heptathlon) are out.</li>
       <li><strong>Both sexes present</strong> in the selected period; events contested by only one sex in a given Games
           simply have no data that year.</li>
-      <li><strong>Olympic Games since 2020</strong> (Tokyo 2020, Paris 2024); only Olympic status (no Intercalated /
+      <li><strong>Olympic Games since 2000</strong> (Sydney 2000 - Paris 2024); only Olympic status (no Intercalated /
           Demonstration / Exhibition).</li>
       <li><strong>Athletics + Swimming.</strong> Currently <em>31 disciplines</em>. (Sports whose rules differ by sex or
           whose scoring isn't a clean objective number are left out.)</li>
     </ul>
     <p class="muted">Data source: <a href="https://www.olympedia.org" target="_blank" rel="noopener">Olympedia.org</a>,
-      results for men &amp; women, Olympic Games since 2020. Values used as recorded, without extra correction
+      results for men &amp; women, Olympic Games since 2000. Values used as recorded, without extra correction
       (e.g. no adjustment for wind, altitude, pool length, or manual vs automatic timing).</p>
   </section>
 </main>

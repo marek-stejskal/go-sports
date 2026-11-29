@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 src = ROOT / "docs" / "data" / "events.json"
 out = ROOT / "docs" / "data.json"
 
-MIN_YEAR = 2020  # take Olympic Games from this year onward
+MIN_YEAR = 2000  # take Olympic Games from this year onward
 
 payload = json.loads(src.read_text(encoding="utf-8"))
 

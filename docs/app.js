@@ -55,7 +55,7 @@
   function betterLower() { return !META || META.better === "min"; }
   function unit() { return isTime() ? "s" : (META.unit || "m"); }
   function unitLabel() { return isTime() ? "time (s)" : ("distance (" + unit() + ")"); }
-  function betterWord() { return betterLower() ? "lower is better" : "higher is better"; }
+  function betterWord() { return "better at bottom"; }
 
   function regression(pts) {
     var n = pts.length; if (n < 2) return null;
@@ -77,9 +77,11 @@
     var pad = (hi - lo) * 0.06 || 0.5;
     return [lo - pad, hi + pad];
   }
-  // timed: lower value at bottom (better at bottom); distance: higher value at top (better at top)
+  // UNIFIED: "better" is always at the BOTTOM. Values stay honest (metres in metres, seconds in seconds);
+  // for distance events we only reverse the direction of the axis so that 'higher metres' renders downward as 'better'.
   function makeY(yMin, yMax) {
-    return function (v) { return M.top + (1 - (v - yMin) / (yMax - yMin)) * plotH; };
+    if (betterLower()) return function (v) { return M.top + (1 - (v - yMin) / (yMax - yMin)) * plotH; }; // smaller value -> bottom (better)
+    return function (v) { return M.top + ((v - yMin) / (yMax - yMin)) * plotH; };                       // larger value -> bottom (better)
   }
   function yAxis(yMin, yMax, y) {
     var ticks = 6;
