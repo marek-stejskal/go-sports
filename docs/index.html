@@ -57,7 +57,14 @@
     <p><strong>Two kinds of measure.</strong> Running &amp; swimming events are <em>time in seconds</em> (<strong>lower is
     better</strong>, the better value sits lower on timed charts); field events (jumps/throws: long jump, triple jump,
     high jump, pole vault, shot put, discus, hammer, javelin) are <em>distance in metres</em> (<strong>higher is better</strong>,
-    the better value sits higher). The axis label always says which.</p>
+    the better value sits higher). The axis label always says which. <strong>Each event uses exactly one metric</strong>
+    (e.g. discus = metres, never time); results are taken from the source as recorded.</p>
+
+    <p><strong>Outliers excluded.</strong> To keep charts readable, extreme outliers are trimmed per discipline and sex
+    using robust Tukey fences (1.5&times;IQR), <em>only on the 'worse' side</em>: for timed events only overly slow results
+    are dropped (never overly fast); for field events only overly short results are dropped (never overly far).
+    <strong>Medallists and best results are always kept.</strong> Invalid results (DNS/DNF/DQ/NM, <code>0.00</code>
+    placeholders, non-positive values) are not shown at all. Trimming affects the chart and statistics equally.</p>
 
     <h3>Chart types (pick from the dropdown)</h3>
     <ul>

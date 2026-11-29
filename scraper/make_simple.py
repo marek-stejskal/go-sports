@@ -31,10 +31,28 @@ EN_LABEL = {
     "swm-200im": "200 m individual medley", "swm-400im": "400 m individual medley",
 }
 
+def quantile(sorted_vals, p):
+    if not sorted_vals:
+        return None
+    i = (len(sorted_vals) - 1) * p
+    lo, hi = int(i), int(i) + 1
+    hi = min(hi, len(sorted_vals) - 1)
+    return sorted_vals[lo] + (sorted_vals[hi] - sorted_vals[lo]) * (i - lo)
+
+
+def tukey_bounds(vals, k=1.5):
+    """Robust outlier fence (Tukey): [Q1 - k*IQR, Q3 + k*IQR]."""
+    s = sorted(vals)
+    q1, q3 = quantile(s, 0.25), quantile(s, 0.75)
+    iqr = q3 - q1
+    return (q1 - k * iqr, q3 + k * iqr)
+
+
 records_all = payload["records"]
 
 events_out = []
 records_out = []
+outliers_removed = 0
 
 for e in payload["events"]:
     key = e["key"]
@@ -51,12 +69,26 @@ for e in payload["events"]:
         unit=e["unit"],
         better=e["better"],        # 'min' or 'max'
     ))
-    for r in sel:
-        records_out.append(dict(
-            event=key,
-            athlete=r["athlete"], noc=r["noc"], sex=r["sex"],
-            value=r["value"], medal=r["medal"], year=r["year"], games=r["games"],
-        ))
+    # robust outlier removal per event x sex (Tukey 1.5*IQR) so extreme points don't distort charts.
+    # ONLY trim the 'bad' side: for timed events drop slow outliers (never remove fast); for distance drop short (never remove far).
+    kind = e["kind"]
+    for sex in ("M", "F"):
+        group = [r for r in sel if r["sex"] == sex]
+        if len(group) >= 4:
+            lo_fence, hi_fence = tukey_bounds([r["value"] for r in group], k=1.5)
+            if kind == "time":
+                kept = [r for r in group if r["value"] <= hi_fence]      # drop slow; keep every fast time
+            else:
+                kept = [r for r in group if r["value"] >= lo_fence]      # drop short; keep every far result
+        else:
+            kept = group
+        outliers_removed += len(group) - len(kept)
+        for r in kept:
+            records_out.append(dict(
+                event=key,
+                athlete=r["athlete"], noc=r["noc"], sex=r["sex"],
+                value=r["value"], medal=r["medal"], year=r["year"], games=r["games"],
+            ))
 
 events_out.sort(key=lambda e: (e["sport"], e["label"]))
 records_out.sort(key=lambda r: (r["event"], r["year"], r["sex"], r["value"]))
@@ -75,4 +107,5 @@ data = dict(
     records=records_out,
 )
 out.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-print(f"wrote {out}: {len(events_out)} events, {len(records_out)} records, years {years}")
+print(f"wrote {out}: {len(events_out)} events, {len(records_out)} records, years {years}; outliers removed: {outliers_removed}")
+
