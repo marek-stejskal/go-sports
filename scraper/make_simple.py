@@ -63,6 +63,7 @@ for e in payload["events"]:
     events_out.append(dict(
         key=key,
         sport=e["sport"],
+        season=e.get("season", "Summer"),
         label=EN_LABEL.get(key, e["label"]),
         name=e["name"],
         kind=e["kind"],            # 'time' -> seconds, lower better ; 'distance' -> metres, higher better

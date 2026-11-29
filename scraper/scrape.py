@@ -72,9 +72,12 @@ EVENTS = [
     dict(key="swm-200fly", sport="Swimming", name="200 metres Butterfly", kind="time", unit="s", label="200 m butterfly"),
     dict(key="swm-200im", sport="Swimming", name="200 metres Individual Medley", kind="time", unit="s", label="200 m individual medley"),
     dict(key="swm-400im", sport="Swimming", name="400 metres Individual Medley", kind="time", unit="s", label="400 m individual medley"),
+    # ---- Winter: Speed Skating (time; identical distance + format for both sexes; no shortened courses) ----
+    dict(key="ssk-1000", sport="Speed Skating", name="1,000 metres", kind="time", unit="s", label="1000 m", season="Winter"),
+    dict(key="ssk-1500", sport="Speed Skating", name="1,500 metres", kind="time", unit="s", label="1500 m", season="Winter"),
 ]
 
-SPORT_CODE = {"Athletics": "ATH", "Swimming": "SWM"}
+SPORT_CODE = {"Athletics": "ATH", "Swimming": "SWM", "Speed Skating": "SSK"}
 
 MEDALS = {"Gold", "Silver", "Bronze"}
 
@@ -85,9 +88,12 @@ NON_RESULT = {
     "loss of contact warnings", "bent knee warnings",
     "misses at best height cleared", "total misses thru best height cleared",
 }
-SPLIT_HINTS = ("split", "half-marathon", "half marathon", " km", "km ", "50 m", "50-", "200m", "1,000", "1000 m")
+SPLIT_HINTS = ("split", "half-marathon", "half marathon", " km", "km ", "50 m", "50-", "200m", "1,000", "1000 m", "race #", "100-500", "100 m")
 ROUND_COLS_TIMED = {"r1", "r2", "r3", "r4", "r5", "r6", "sf", "f", "final", "finals", "qf"}
+TIMED_FINAL_COLS = {"final", "finals", "f"}
 FIELD_RESULT_COLS = {"distance", "final", "qualifying", "best height cleared", "best", "result", "height"}
+FIELD_FINAL_COLS = {"distance", "final", "best height cleared", "best", "result", "height"}
+FIELD_QUAL_COLS = {"qualifying"}
 FIELD_ROUND_RE = re.compile(r"^round #\d+ distance$")
 
 INVALID_TIME = {"", "-", "x", "X", "DNF", "DNS", "DSQ", "DQ", "NM", "NT", "DNC", "RET", "PUL", "--"}
@@ -250,7 +256,20 @@ def parse_results_page(html: str, kind: str):
 
     rows_out: list[dict] = []
 
-    for table in tables:
+    # for field events, prefer the summary table (qualifying + final); ignore per-attempt qualifying tables
+    tables_to_scan = tables
+    if kind != "time":
+        summary = []
+        for t in tables:
+            trs = t.find_all("tr")
+            if len(trs) >= 2:
+                hdr = [cell_text(c).lower().strip() for c in trs[0].find_all(["th", "td"])]
+                if ("qualifying" in hdr or "final" in hdr) and "competitor" in hdr:
+                    summary.append(t)
+        if summary:
+            tables_to_scan = summary
+
+    for table in tables_to_scan:
         trs = table.find_all("tr")
         if len(trs) < 2:
             continue
@@ -264,6 +283,8 @@ def parse_results_page(html: str, kind: str):
         num_i = next((i for i, h in enumerate(header) if h in ("number", "lane", "start order", "bib")), None)
 
         result_cols: list[int] = []
+        timed_final_cols: list[int] = []
+        timed_qual_cols: list[int] = []
         if kind == "time":
             for i, h in enumerate(header):
                 if i in (pos_i, comp_i, noc_i, num_i):
@@ -274,14 +295,20 @@ def parse_results_page(html: str, kind: str):
                     continue
                 if is_timed_header(h) or h in ROUND_COLS_TIMED:
                     result_cols.append(i)
+                    timed_final_cols.append(i) if h in TIMED_FINAL_COLS else timed_qual_cols.append(i)
         else:
+            final_cols: list[int] = []
+            qual_cols: list[int] = []
             for i, h in enumerate(header):
                 if i in (pos_i, comp_i, noc_i, num_i):
                     continue
                 if h in NON_RESULT:
                     continue
-                if h in FIELD_RESULT_COLS or FIELD_ROUND_RE.match(h):
-                    result_cols.append(i)
+                if h in FIELD_QUAL_COLS:
+                    qual_cols.append(i)
+                elif h in FIELD_FINAL_COLS:
+                    final_cols.append(i)
+                # note: per-round attempts (FIELD_ROUND_RE) are ignored; summary best/final/qualifying columns suffice
 
         for tr in trs[1:]:
             cells = tr.find_all(["th", "td"])
@@ -305,15 +332,37 @@ def parse_results_page(html: str, kind: str):
                     medal = t
                     break
 
-            vals: list[float] = []
-            for i in result_cols:
-                if i >= len(texts):
-                    continue
-                v = parse_time(texts[i]) if kind == "time" else parse_distance(texts[i])
-                if v is not None:
-                    vals.append(v)
+            vals: list[float] = []     # final-round results (or overall best for timed)
+            qual_vals: list[float] = []  # qualifying-round results (field events)
+            if kind == "time":
+                # value = best in FINAL if present; else best in qualifying/heats; medal from final
+                for i in timed_final_cols:
+                    if i >= len(texts):
+                        continue
+                    v = parse_time(texts[i])
+                    if v is not None:
+                        vals.append(v)
+                for i in timed_qual_cols:
+                    if i >= len(texts):
+                        continue
+                    v = parse_time(texts[i])
+                    if v is not None:
+                        qual_vals.append(v)
+            else:
+                for i in final_cols:
+                    if i >= len(texts):
+                        continue
+                    v = parse_distance(texts[i])
+                    if v is not None:
+                        vals.append(v)
+                for i in qual_cols:
+                    if i >= len(texts):
+                        continue
+                    v = parse_distance(texts[i])
+                    if v is not None:
+                        qual_vals.append(v)
 
-            rows_out.append(dict(athlete=athlete, noc=noc, athlete_id=athlete_id, medal=medal, vals=vals))
+            rows_out.append(dict(athlete=athlete, noc=noc, athlete_id=athlete_id, medal=medal, vals=vals, qual_vals=qual_vals))
 
     return meta, rows_out, games_name, year, status
 
@@ -346,27 +395,38 @@ def scrape_event(ev: dict, eid: int, sex: str) -> list[dict]:
         if not year:
             continue
 
-        best: dict[tuple, dict] = {}
+        # aggregate per athlete across summary + round tables; then pick value consistently with medal
+        agg: dict[tuple, dict] = {}
         for r in rows:
             key = (r["athlete_id"] or r["athlete"], r["noc"])
-            value = None
-            if r["vals"]:
-                value = min(r["vals"]) if better == "min" else max(r["vals"])
-            cur = best.get(key)
+            cur = agg.get(key)
             if cur is None:
-                best[key] = dict(r, value=value)
-            else:
-                if value is not None and (cur["value"] is None or (value < cur["value"] if better == "min" else value > cur["value"])):
-                    cur["value"] = value
-                if r["medal"] and not cur["medal"]:
-                    cur["medal"] = r["medal"]
+                cur = dict(athlete=r["athlete"], noc=r["noc"], athlete_id=r["athlete_id"], medal=None, final_vals=[], qual_vals=[])
+                agg[key] = cur
+            cur["final_vals"].extend(r["vals"])
+            cur["qual_vals"].extend(r.get("qual_vals", []))
+            if r["medal"] and not cur["medal"]:
+                cur["medal"] = r["medal"]
 
-        for r in best.values():
-            if r["value"] is None:
-                continue  # no objective result (DNS/DNF/DQ/NM/0.00-placeholder...)
+        for r in agg.values():
+            final_vals, qual_vals = r["final_vals"], r["qual_vals"]
+            if kind == "time":
+                if final_vals:
+                    value = min(final_vals)        # best in final round
+                elif qual_vals:
+                    value = min(qual_vals)         # else best in qualifying/heats
+                else:
+                    continue
+            else:
+                if final_vals:
+                    value = max(final_vals)        # best in final round
+                elif qual_vals:
+                    value = max(qual_vals)         # else best in qualifying
+                else:
+                    continue
             records.append(dict(
                 event=ev["key"], sex=sex, athlete=r["athlete"], noc=r["noc"], athlete_id=r["athlete_id"],
-                year=int(year), games=games_name, value=round(r["value"], 4), medal=r["medal"],
+                year=int(year), games=games_name, value=round(value, 4), medal=r["medal"],
             ))
     return records
 
@@ -414,7 +474,7 @@ def main():
         n = len(all_records) - rec_before
         print(f"         -> {n} records", flush=True)
         events_meta.append(dict(
-            key=ev["key"], sport=ev["sport"], label=ev["label"], name=ev["name"],
+            key=ev["key"], sport=ev["sport"], label=ev["label"], name=ev["name"], season=ev.get("season", "Summer"),
             kind=ev["kind"], unit=ev["unit"], better="min" if ev["kind"] == "time" else "max",
             has_men=bool(men_id), has_women=bool(women_id), count=n,
         ))
