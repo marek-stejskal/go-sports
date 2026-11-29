@@ -32,6 +32,9 @@
   }
   function fmt(v) {
     var r = Math.round(v * 100) / 100;
+    // field events (distance/height in metres): plain number, NEVER mm:ss
+    if (!isTime()) return (Math.round(r * 100) / 100).toString();
+    // timed events: seconds, or m:ss(.cc) / h:mm:ss for longer
     if (Math.abs(r) < 60) return (Math.round(r * 100) / 100).toString();
     var neg = r < 0 ? "-" : "", a = Math.abs(r), m = Math.floor(a / 60), s = a - m * 60;
     return neg + m + ":" + (s < 10 ? "0" : "") + (Math.round(s * 100) / 100);
