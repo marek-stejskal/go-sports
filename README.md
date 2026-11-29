@@ -1,51 +1,52 @@
-﻿# Muži vs. ženy na olympiádě
+﻿# Men vs. Women at the Olympics
 
-Jednoduchá **statická webová stránka** (žádné buildovací nástroje, žádné závislosti) porovnávající
-mužské a ženské výkony na olympijských hrách ve sportech s **objektivní, číselnou měrou**
-(čas / délka / výška). Žádné týmové sporty, žádné „versus“ souboje, žádné hodnocení kreativity porotou.
+Simple **static web page** (no build tools, no dependencies) comparing men's and women's performances at Olympic Games
+in sports with an **objective numeric result** (time / distance / height). No team sports, no relays, no head-to-head
+"versus", no judged/creative scoring. Live: https://marek-stejskal.github.io/go-sports/
 
-**Výchozí verze:** Paříž 2024, disciplína 100 m, každý bod = jeden sportovec, medaile decentně vyznačené,
-překryv mužských a ženských výkonů na jednom grafu.
+**Default version:** Olympic Games **since 2020**, **31 disciplines** (Athletics + Swimming) with objective measure and
+**identical conditions for men and women** — same event, **same distance + format, no shortened courses for one sex**
+(no relays/teams/versus/judging; combined events excluded). One dot = one athlete; medals subtly ringed; overlap of
+men's and women's performance shown. Chart types: **scatter by year / beeswarm / box plot / histogram / ECDF** +
+discipline selector. Page in English.
 
-## Struktura
+## Structure
 
 ```
-docs/                 ← hotový web (nasazuje se na GitHub Pages)
+docs/                  <- built website (deployed to GitHub Pages)
   index.html
-  app.js
+  app.js               <- custom SVG charts, no library
   styles.css
-  data.json           ← data pro stránku (Paříž 2024, 100 m)
-  data/events.json    ← volitelně: kompletní stažená data (všechny disciplíny)
-scraper/              ← stahovací skripty (Python 3)
-  scrape.py           ← scrapuje Olympedia.org → docs/data/events.json
-  make_simple.py      ← filtruje z events.json → docs/data.json (2024 + 100 m)
+  data.json            <- page data (31 disciplines, Olympic Games since 2020)
+  data/events.json     <- optional: full scraped dataset (all disciplines, all years)
+scraper/               <- data scripts (Python 3)
+  scrape.py            <- scrapes Olympedia.org -> docs/data/events.json
+  make_simple.py       <- filters events.json -> docs/data.json (31 disciplines, year >= 2020)
 ```
 
-## Nasazení na GitHub Pages
+## Deploy on GitHub Pages
 
-1. Nahraj tento repozitář na GitHub.
-2. **Settings → Pages → Build and deployment → Source: Deploy from a branch.**
-3. Vyber větev a složku **`/docs`**. Ulož.
-4. Stránka běží na `https://<uzivatel>.github.io/<repo>/`.
+1. Push this repository to GitHub (public).
+2. **Settings -> Pages -> Build and deployment -> Source: Deploy from a branch.**
+3. Choose branch `main`, folder **`/docs`** -> **Save**.
+4. Runs at `https://<user>.github.io/<repo>/`. No build or GitHub Action needed; `docs/` is plain HTML/JS/CSS + JSON.
 
-Žádný build ani GitHub Action není potřeba — obsah `docs/` je hotové statické HTML/JS/CSS + JSON.
-
-## Lokální prohlížení
+### Local preview
 
 ```sh
 cd docs
 python -m http.server 8000
-# otevři http://localhost:8000
+# open http://localhost:8000
 ```
-(Stačí otevřít i `docs/index.html`, ale přes server se `fetch('data.json')` načítá spolehlivěji.)
 
-## Přegenerování dat
+## Regenerate data
 
 ```sh
 pip install beautifulsoup4 requests
-python scraper/scrape.py            # stáhne a uloží docs/data/events.json (pomalé, s cache v scraper/cache/)
-python scraper/make_simple.py       # vyrobí docs/data.json pro stránku
+python scraper/scrape.py            # download -> docs/data/events.json (slow; cached in scraper/cache/)
+python scraper/make_simple.py       # build docs/data.json for the page
 ```
 
-Zdroj dat: **[Olympedia.org](https://www.olympedia.org)**. Stáhnutá HTML se cachuje v `scraper/cache/`.
-Hodnoty časů/délek jsou brány tak, jak jsou ve zdroji (bez úprav na vítr, nadmořskou výšku, bazén, ruční/automatické časování).
+Data source: **[Olympedia.org](https://www.olympedia.org)**. Downloaded HTML is cached in `scraper/cache/`.
+Times/distances are used as recorded in the source (no adjustment for wind, altitude, pool length, or manual vs automatic
+timing); participation differs between sexes across Games.
