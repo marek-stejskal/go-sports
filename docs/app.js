@@ -197,7 +197,7 @@
     svg.appendChild(el("line", { x1: M.left, y1: M.top + plotH, x2: W - M.right, y2: M.top + plotH, class: "axis" }));
     svg.appendChild(el("line", { x1: M.left, y1: M.top, x2: M.left, y2: M.top + plotH, class: "axis" }));
     for (var t = 0; t <= bins; t += 2) svg.appendChild(el("text", { x: X(t), y: M.top + plotH + 22, "text-anchor": "middle", class: "tick" }, fmt(yMin + t * span)));
-    svg.appendChild(el("text", { x: M.left + plotW / 2, y: H - 8, "text-anchor": "middle", class: "axis-title" }, unitLabel() + " - " + betterWord()));
+    svg.appendChild(el("text", { x: M.left + plotW / 2, y: H - 8, "text-anchor": "middle", class: "axis-title" }, unitLabel() + (betterLower() ? " (less=better)" : " (more=better)")));
     svg.appendChild(el("text", { x: 16, y: M.top + plotH / 2, class: "axis-title", transform: "rotate(-90 16 " + (M.top + plotH / 2) + ")" }, "number of athletes"));
     for (var i = 0; i < bins; i++) {
       svg.appendChild(el("rect", { x: X(i) + 1, y: M.top + plotH - Hh(cm[i]), width: bw / 2 - 1, height: Hh(cm[i]), fill: MEN, "fill-opacity": 0.55 }));
@@ -214,7 +214,7 @@
     svg.appendChild(el("line", { x1: M.left, y1: M.top, x2: M.left, y2: M.top + plotH, class: "axis" }));
     for (var i = 0; i <= 5; i++) { var p = i / 5, yy = yf(p); svg.appendChild(el("line", { x1: M.left, y1: yy, x2: W - M.right, y2: yy, class: "grid" })); svg.appendChild(el("text", { x: M.left - 10, y: yy + 4, "text-anchor": "end", class: "tick" }, Math.round(p * 100) + "%")); }
     for (var t = 0; t <= 5; t++) { var xv = yMin + (yMax - yMin) * t / 5; svg.appendChild(el("text", { x: xf(xv), y: M.top + plotH + 22, "text-anchor": "middle", class: "tick" }, fmt(xv))); }
-    svg.appendChild(el("text", { x: M.left + plotW / 2, y: H - 8, "text-anchor": "middle", class: "axis-title" }, unitLabel() + " - " + betterWord()));
+    svg.appendChild(el("text", { x: M.left + plotW / 2, y: H - 8, "text-anchor": "middle", class: "axis-title" }, unitLabel() + (betterLower() ? " (better side: left)" : " (better side: right)")));
     svg.appendChild(el("text", { x: 16, y: M.top + plotH / 2, class: "axis-title", transform: "rotate(-90 16 " + (M.top + plotH / 2) + ")" }, "cumulative share"));
     drawLine(men, MEN); drawLine(women, WOMEN);
     function drawLine(arr, color) {
