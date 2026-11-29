@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Men vs. Women at the Olympics — 100 m, Olympics since 2020</title>
-<meta name="description" content="Simple scatter chart comparing men's and women's 100 m performances at Olympic Games since 2020 (Tokyo 2020, Paris 2024). One dot = one athlete, objective time in seconds, medals marked.">
+<title>Men vs. Women at the Olympics — objective individual events, Olympics since 2020</title>
+<meta name="description" content="Simple charts comparing men's and women's performances at Olympic Games since 2020 in objective individual sports with identical conditions (same distance + format, no relays/teams/versus/judging). One dot = one athlete, time or distance, medals marked.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,14 +12,17 @@
 <header>
   <h1>Men vs. Women at the Olympics</h1>
   <p class="sub">
-    Objective performance = <strong>time in seconds</strong>, no judges' scores, no teams.
-    Event <strong>100 metres</strong>, <strong>Olympic Games since 2020</strong> (Tokyo 2020, Paris 2024).
+    Objective performance = <strong>time in seconds</strong> or <strong>distance in metres</strong>, no judges' scores, no teams.
+    Objective individual events, identical conditions for men and women, <strong>Olympic Games since 2020</strong>. Pick a discipline.
     Each dot is one athlete; the axis shows their best result at those Games.
   </p>
 </header>
 
 <main>
   <div class="controls">
+    <label>Discipline
+      <select id="sel-event"></select>
+    </label>
     <label>Chart type
       <select id="sel-chart">
         <option value="scatter" selected>Scatter by year</option>
@@ -36,7 +39,7 @@
   <div id="stats" class="stats"></div>
 
   <div class="chart-card">
-    <svg id="chart" viewBox="0 0 900 470" role="img" aria-label="Scatter chart: 100 m time vs year of Olympic Games, men and women"></svg>
+    <svg id="chart" viewBox="0 0 900 470" role="img" aria-label="Chart comparing men's and women's performances; time or distance vs year of Olympic Games"></svg>
     <div class="legend">
       <span class="key m">men</span>
       <span class="key f">women</span>
@@ -46,36 +49,51 @@
 
   <section class="note">
     <h2>How to read this chart</h2>
-    <p>Common to every type: <strong>lower time = better</strong>; <strong>one mark = one athlete</strong> (best result
-    across all rounds at those Games, not just medallists); men and women drawn together so <strong>overlap</strong> is
-    visible; <strong>medals = subtle ring</strong> (<span class="m-gold">gold</span>, <span class="m-silver">silver</span>,
-    <span class="m-bronze">bronze</span>) separately per sex; hover any mark for name, country, year, Games, time, medal.
-    The <em>overlap</em> statistic above says what share of women falls inside the men's range.</p>
+    <p>Common to every type: <strong>one mark = one athlete</strong> (best result across all rounds at those Games,
+    not just medallists); men and women drawn together so <strong>overlap</strong> is visible; <strong>medals = subtle
+    ring</strong> (<span class="m-gold">gold</span>, <span class="m-silver">silver</span>, <span class="m-bronze">bronze</span>)
+    separately per sex; hover any mark for name, country, year, Games, result, medal. The <em>overlap</em> statistic above
+    says what share of women falls inside the men's range.</p>
+    <p><strong>Two kinds of measure.</strong> Running &amp; swimming events are <em>time in seconds</em> (<strong>lower is
+    better</strong>, the better value sits lower on timed charts); field events (jumps/throws: long jump, triple jump,
+    high jump, pole vault, shot put, discus, hammer, javelin) are <em>distance in metres</em> (<strong>higher is better</strong>,
+    the better value sits higher). The axis label always says which.</p>
 
     <h3>Chart types (pick from the dropdown)</h3>
     <ul>
       <li><strong>Scatter by year</strong> — horizontal axis = year of Olympic Games (each Games its own grid line; no artificial
-          "V"); vertical = time; dashed lines = best man / best woman; optional <em>trend line per sex</em> (linear fit — with two
+          "V"); vertical = result (time/distance); dashed lines = best man / best woman; optional <em>trend line per sex</em> (linear fit — with two
           Games just connects the clouds, read as direction, not proof).</li>
       <li><strong>Beeswarm (men vs women)</strong> — value on the vertical axis, dots packed side-by-side ("swarm") in a men
           column and a women column so nothing hides; <em>shape/density</em> shows concentration and overlap; medals ringed.
           (Note: no year axis here — it's a pure distribution view.)</li>
       <li><strong>Box plot per sex</strong> — box = middle 50% (Q1-Q3), line = median, whiskers = min/max, faint dots = every
           athlete; compare men vs women spread at a glance.</li>
-      <li><strong>Histogram per sex</strong> — shared time bins, men (blue) + women (red) bars; vertical = number of athletes;
+      <li><strong>Histogram per sex</strong> — shared result bins, men (blue) + women (red) bars; vertical = number of athletes;
           shows where each sex clusters and where bins overlap.</li>
-      <li><strong>ECDF (cumulative share)</strong> — empirical cumulative distribution: vertical = % of athletes at or below a
-          time; horizontal = time. Curve on the left = faster. A women's curve overlapping men's = similar performance; shift
-          right = slower. Cleanest single view of distribution difference.</li>
+      <li><strong>ECDF (cumulative share)</strong> - empirical cumulative distribution: vertical = % of athletes at or below
+          a result; horizontal = result. The better side (left for time, right for distance) means stronger. A women's curve
+          overlapping men's = similar performance. Cleanest single view of distribution difference.</li>
     </ul>
 
-    <h3>Scope</h3>
+    <h3>Scope - which disciplines are included</h3>
     <ul>
-      <li>Only sports with an objective numeric measure; no teams, relays, head-to-head "versus", or creative scoring.
-          Same event and distance for both sexes. <strong>Olympic Games since 2020</strong> (Tokyo 2020, Paris 2024).</li>
+      <li><strong>Only objective individual sports:</strong> a numeric result (time / distance / height); no teams, relays,
+          head-to-head "versus", mixed pairs, or scoring by judges/creativity.</li>
+      <li><strong>Identical conditions for men and women:</strong> same event, <em>same distance, same format</em>.
+          <strong>No shortened courses for one sex.</strong> That excludes, for example, men's 110 m hurdles vs women's
+          100 m hurdles, men's 50 km race walk, men's 1500 m vs women's 800 m swimming, relays, and differing weight
+          classes. Combined events (decathlon/heptathlon) are out.</li>
+      <li><strong>Both sexes present</strong> in the selected period; events contested by only one sex in a given Games
+          simply have no data that year.</li>
+      <li><strong>Olympic Games since 2020</strong> (Tokyo 2020, Paris 2024); only Olympic status (no Intercalated /
+          Demonstration / Exhibition).</li>
+      <li><strong>Athletics + Swimming.</strong> Currently <em>31 disciplines</em>. (Sports whose rules differ by sex or
+          whose scoring isn't a clean objective number are left out.)</li>
     </ul>
-    <p class="muted">Data source: <a href="https://www.olympedia.org/event_names/40" target="_blank" rel="noopener">Olympedia.org</a>,
-      100 metres (Men/Women), Olympic Games since 2020. Values used as recorded, without extra correction.</p>
+    <p class="muted">Data source: <a href="https://www.olympedia.org" target="_blank" rel="noopener">Olympedia.org</a>,
+      results for men &amp; women, Olympic Games since 2020. Values used as recorded, without extra correction
+      (e.g. no adjustment for wind, altitude, pool length, or manual vs automatic timing).</p>
   </section>
 </main>
 
