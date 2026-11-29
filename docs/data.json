@@ -1,0 +1,1330 @@
+{
+ "event": "ath-100m",
+ "sport": "Athletics",
+ "label": "100 m",
+ "name": "100 metres",
+ "year": 2024,
+ "kind": "time",
+ "unit": "s",
+ "better": "min",
+ "source": "Olympedia.org (https://www.olympedia.org), scraped for this project",
+ "generated": "2026-11-29",
+ "records": [
+  {
+   "athlete": "Julien Alfred",
+   "noc": "LCA",
+   "sex": "F",
+   "value": 10.72,
+   "medal": "Gold"
+  },
+  {
+   "athlete": "Marie-Josée Ta Lou-Smith",
+   "noc": "CIV",
+   "sex": "F",
+   "value": 10.87,
+   "medal": null
+  },
+  {
+   "athlete": "Sha'Carri Richardson",
+   "noc": "USA",
+   "sex": "F",
+   "value": 10.87,
+   "medal": "Silver"
+  },
+  {
+   "athlete": "Tia Clayton",
+   "noc": "JAM",
+   "sex": "F",
+   "value": 10.89,
+   "medal": null
+  },
+  {
+   "athlete": "Daryll Neita",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 10.92,
+   "medal": null
+  },
+  {
+   "athlete": "Melissa Jefferson",
+   "noc": "USA",
+   "sex": "F",
+   "value": 10.92,
+   "medal": "Bronze"
+  },
+  {
+   "athlete": "Shelly-Ann Fraser-Pryce",
+   "noc": "JAM",
+   "sex": "F",
+   "value": 10.92,
+   "medal": null
+  },
+  {
+   "athlete": "Audrey Leduc",
+   "noc": "CAN",
+   "sex": "F",
+   "value": 10.95,
+   "medal": null
+  },
+  {
+   "athlete": "Twanisha Terry",
+   "noc": "USA",
+   "sex": "F",
+   "value": 10.97,
+   "medal": null
+  },
+  {
+   "athlete": "Ewa Swoboda",
+   "noc": "POL",
+   "sex": "F",
+   "value": 10.99,
+   "medal": null
+  },
+  {
+   "athlete": "Mujinga Kambundji",
+   "noc": "SUI",
+   "sex": "F",
+   "value": 10.99,
+   "medal": null
+  },
+  {
+   "athlete": "Dina Asher-Smith",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 11.01,
+   "medal": null
+  },
+  {
+   "athlete": "Gina Bass",
+   "noc": "GAM",
+   "sex": "F",
+   "value": 11.01,
+   "medal": null
+  },
+  {
+   "athlete": "Gina Lückenkemper",
+   "noc": "GER",
+   "sex": "F",
+   "value": 11.08,
+   "medal": null
+  },
+  {
+   "athlete": "Zoe Hobbs",
+   "noc": "NZL",
+   "sex": "F",
+   "value": 11.08,
+   "medal": null
+  },
+  {
+   "athlete": "Boglárka Takács",
+   "noc": "HUN",
+   "sex": "F",
+   "value": 11.1,
+   "medal": null
+  },
+  {
+   "athlete": "Imani Lansiquot",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 11.1,
+   "medal": null
+  },
+  {
+   "athlete": "Rani Rosius",
+   "noc": "BEL",
+   "sex": "F",
+   "value": 11.1,
+   "medal": null
+  },
+  {
+   "athlete": "Karolína Maňasová",
+   "noc": "CZE",
+   "sex": "F",
+   "value": 11.11,
+   "medal": null
+  },
+  {
+   "athlete": "Gladymar Torres",
+   "noc": "PUR",
+   "sex": "F",
+   "value": 11.12,
+   "medal": null
+  },
+  {
+   "athlete": "Gémima Joseph",
+   "noc": "FRA",
+   "sex": "F",
+   "value": 11.13,
+   "medal": null
+  },
+  {
+   "athlete": "Patrizia van der Weken",
+   "noc": "LUX",
+   "sex": "F",
+   "value": 11.13,
+   "medal": null
+  },
+  {
+   "athlete": "Maboundou Koné",
+   "noc": "CIV",
+   "sex": "F",
+   "value": 11.17,
+   "medal": null
+  },
+  {
+   "athlete": "Shashalee Forbes",
+   "noc": "JAM",
+   "sex": "F",
+   "value": 11.19,
+   "medal": null
+  },
+  {
+   "athlete": "Delphine Nkansa",
+   "noc": "BEL",
+   "sex": "F",
+   "value": 11.2,
+   "medal": null
+  },
+  {
+   "athlete": "Polyniki Emmanouilidou",
+   "noc": "GRE",
+   "sex": "F",
+   "value": 11.25,
+   "medal": null
+  },
+  {
+   "athlete": "Bree Masters",
+   "noc": "AUS",
+   "sex": "F",
+   "value": 11.26,
+   "medal": null
+  },
+  {
+   "athlete": "Julia Henriksson",
+   "noc": "SWE",
+   "sex": "F",
+   "value": 11.26,
+   "medal": null
+  },
+  {
+   "athlete": "Rosemary Chukwuma",
+   "noc": "NGR",
+   "sex": "F",
+   "value": 11.26,
+   "medal": null
+  },
+  {
+   "athlete": "Jacqueline Madogo",
+   "noc": "CAN",
+   "sex": "F",
+   "value": 11.27,
+   "medal": null
+  },
+  {
+   "athlete": "Leah Bertrand",
+   "noc": "TTO",
+   "sex": "F",
+   "value": 11.27,
+   "medal": null
+  },
+  {
+   "athlete": "Rebekka Haase",
+   "noc": "GER",
+   "sex": "F",
+   "value": 11.28,
+   "medal": null
+  },
+  {
+   "athlete": "Ella Connolly",
+   "noc": "AUS",
+   "sex": "F",
+   "value": 11.29,
+   "medal": null
+  },
+  {
+   "athlete": "Zaynab Dosso",
+   "noc": "ITA",
+   "sex": "F",
+   "value": 11.3,
+   "medal": null
+  },
+  {
+   "athlete": "Ana Carolina Azevedo",
+   "noc": "BRA",
+   "sex": "F",
+   "value": 11.32,
+   "medal": null
+  },
+  {
+   "athlete": "Michelle-Lee Ahye",
+   "noc": "TTO",
+   "sex": "F",
+   "value": 11.33,
+   "medal": null
+  },
+  {
+   "athlete": "Tima Godbless",
+   "noc": "NGR",
+   "sex": "F",
+   "value": 11.33,
+   "medal": null
+  },
+  {
+   "athlete": "Géraldine Frey",
+   "noc": "SUI",
+   "sex": "F",
+   "value": 11.34,
+   "medal": null
+  },
+  {
+   "athlete": "Natacha Ngoye Akamabi",
+   "noc": "CGO",
+   "sex": "F",
+   "value": 11.34,
+   "medal": null
+  },
+  {
+   "athlete": "Salomé Kora",
+   "noc": "SUI",
+   "sex": "F",
+   "value": 11.35,
+   "medal": null
+  },
+  {
+   "athlete": "Ángela Tenorio",
+   "noc": "ECU",
+   "sex": "F",
+   "value": 11.35,
+   "medal": null
+  },
+  {
+   "athlete": "Joella Lloyd",
+   "noc": "ANT",
+   "sex": "F",
+   "value": 11.37,
+   "medal": null
+  },
+  {
+   "athlete": "Yunisleidy García",
+   "noc": "CUB",
+   "sex": "F",
+   "value": 11.37,
+   "medal": null
+  },
+  {
+   "athlete": "Lorène Bazolo",
+   "noc": "POR",
+   "sex": "F",
+   "value": 11.38,
+   "medal": null
+  },
+  {
+   "athlete": "Cecilia Tamayo",
+   "noc": "MEX",
+   "sex": "F",
+   "value": 11.39,
+   "medal": null
+  },
+  {
+   "athlete": "Gorete Semedo",
+   "noc": "STP",
+   "sex": "F",
+   "value": 11.43,
+   "medal": null
+  },
+  {
+   "athlete": "Viktória Forster",
+   "noc": "SVK",
+   "sex": "F",
+   "value": 11.44,
+   "medal": null
+  },
+  {
+   "athlete": "Ge Manqi",
+   "noc": "CHN",
+   "sex": "F",
+   "value": 11.45,
+   "medal": null
+  },
+  {
+   "athlete": "Magdalena Stefanowicz",
+   "noc": "POL",
+   "sex": "F",
+   "value": 11.47,
+   "medal": null
+  },
+  {
+   "athlete": "Olivia Fotopoulou",
+   "noc": "CYP",
+   "sex": "F",
+   "value": 11.5,
+   "medal": null
+  },
+  {
+   "athlete": "Farzaneh Fasihi",
+   "noc": "IRI",
+   "sex": "F",
+   "value": 11.51,
+   "medal": null
+  },
+  {
+   "athlete": "Alessandra Gasparelli",
+   "noc": "SMR",
+   "sex": "F",
+   "value": 11.54,
+   "medal": null
+  },
+  {
+   "athlete": "Tristan Evelyn",
+   "noc": "BAR",
+   "sex": "F",
+   "value": 11.55,
+   "medal": null
+  },
+  {
+   "athlete": "Lotta Kemppinen",
+   "noc": "FIN",
+   "sex": "F",
+   "value": 11.56,
+   "medal": null
+  },
+  {
+   "athlete": "Guadalupe Tórrez",
+   "noc": "BOL",
+   "sex": "F",
+   "value": 11.6,
+   "medal": null
+  },
+  {
+   "athlete": "Leonie Beu",
+   "noc": "PNG",
+   "sex": "F",
+   "value": 11.63,
+   "medal": null
+  },
+  {
+   "athlete": "Shanti Pereira",
+   "noc": "SGP",
+   "sex": "F",
+   "value": 11.63,
+   "medal": null
+  },
+  {
+   "athlete": "Halle Hazzard",
+   "noc": "GRN",
+   "sex": "F",
+   "value": 11.7,
+   "medal": null
+  },
+  {
+   "athlete": "Zahria Allers-Liburd",
+   "noc": "SKN",
+   "sex": "F",
+   "value": 11.73,
+   "medal": null
+  },
+  {
+   "athlete": "Xenia Hiebert",
+   "noc": "PAR",
+   "sex": "F",
+   "value": 11.77,
+   "medal": null
+  },
+  {
+   "athlete": "Asimenye Simwaka",
+   "noc": "MAW",
+   "sex": "F",
+   "value": 11.78,
+   "medal": null
+  },
+  {
+   "athlete": "Trần Thị Nhi Yến",
+   "noc": "VIE",
+   "sex": "F",
+   "value": 11.79,
+   "medal": null
+  },
+  {
+   "athlete": "Regine Tugade-Watson",
+   "noc": "GUM",
+   "sex": "F",
+   "value": 11.87,
+   "medal": null
+  },
+  {
+   "athlete": "María Alejandra Carmona",
+   "noc": "NCA",
+   "sex": "F",
+   "value": 11.88,
+   "medal": null
+  },
+  {
+   "athlete": "Zhang Bo-Ya",
+   "noc": "TPE",
+   "sex": "F",
+   "value": 11.88,
+   "medal": null
+  },
+  {
+   "athlete": "Mariandrée Chacón",
+   "noc": "GUA",
+   "sex": "F",
+   "value": 11.9,
+   "medal": null
+  },
+  {
+   "athlete": "Valenina Meredova",
+   "noc": "TKM",
+   "sex": "F",
+   "value": 11.95,
+   "medal": null
+  },
+  {
+   "athlete": "Safiatou Acquaviva",
+   "noc": "GUI",
+   "sex": "F",
+   "value": 11.97,
+   "medal": null
+  },
+  {
+   "athlete": "Destiny Smith-Barnett",
+   "noc": "LBR",
+   "sex": "F",
+   "value": 11.99,
+   "medal": null
+  },
+  {
+   "athlete": "Georgiana Sesay",
+   "noc": "SLE",
+   "sex": "F",
+   "value": 11.99,
+   "medal": null
+  },
+  {
+   "athlete": "Vitória Rosa",
+   "noc": "BRA",
+   "sex": "F",
+   "value": 12.02,
+   "medal": null
+  },
+  {
+   "athlete": "Thelma Davies",
+   "noc": "LBR",
+   "sex": "F",
+   "value": 12.05,
+   "medal": null
+  },
+  {
+   "athlete": "Samira Awali Boubacar",
+   "noc": "NIG",
+   "sex": "F",
+   "value": 12.06,
+   "medal": null
+  },
+  {
+   "athlete": "Naomi Akakpo",
+   "noc": "TOG",
+   "sex": "F",
+   "value": 12.34,
+   "medal": null
+  },
+  {
+   "athlete": "Lika Kharchilava",
+   "noc": "GEO",
+   "sex": "F",
+   "value": 12.37,
+   "medal": null
+  },
+  {
+   "athlete": "Marie-Charlotte Gastaud",
+   "noc": "MON",
+   "sex": "F",
+   "value": 12.41,
+   "medal": null
+  },
+  {
+   "athlete": "Chloe David",
+   "noc": "VAN",
+   "sex": "F",
+   "value": 12.44,
+   "medal": null
+  },
+  {
+   "athlete": "Silina Pha Aphay",
+   "noc": "LAO",
+   "sex": "F",
+   "value": 12.45,
+   "medal": null
+  },
+  {
+   "athlete": "Faiqa Riaz",
+   "noc": "PAK",
+   "sex": "F",
+   "value": 12.49,
+   "medal": null
+  },
+  {
+   "athlete": "Shahd Ashraf",
+   "noc": "QAT",
+   "sex": "F",
+   "value": 12.53,
+   "medal": null
+  },
+  {
+   "athlete": "Mazoon Al-Alawi",
+   "noc": "OMA",
+   "sex": "F",
+   "value": 12.58,
+   "medal": null
+  },
+  {
+   "athlete": "Filomenaleonisa Iakopo",
+   "noc": "ASA",
+   "sex": "F",
+   "value": 12.78,
+   "medal": null
+  },
+  {
+   "athlete": "Alisar Youssef",
+   "noc": "SYR",
+   "sex": "F",
+   "value": 12.93,
+   "medal": null
+  },
+  {
+   "athlete": "Sydney Francisco",
+   "noc": "PLW",
+   "sex": "F",
+   "value": 13.15,
+   "medal": null
+  },
+  {
+   "athlete": "Mariam Kareem",
+   "noc": "UAE",
+   "sex": "F",
+   "value": 13.26,
+   "medal": null
+  },
+  {
+   "athlete": "Kamia Yousufi",
+   "noc": "AFG",
+   "sex": "F",
+   "value": 13.42,
+   "medal": null
+  },
+  {
+   "athlete": "Sefora Ada Eto",
+   "noc": "GEQ",
+   "sex": "F",
+   "value": 13.63,
+   "medal": null
+  },
+  {
+   "athlete": "Bouha Sidi",
+   "noc": "MTN",
+   "sex": "F",
+   "value": 13.71,
+   "medal": null
+  },
+  {
+   "athlete": "Temalini Manatoa",
+   "noc": "TUV",
+   "sex": "F",
+   "value": 14.04,
+   "medal": null
+  },
+  {
+   "athlete": "Sharon Firisua",
+   "noc": "SOL",
+   "sex": "F",
+   "value": 14.31,
+   "medal": null
+  },
+  {
+   "athlete": "Noah Lyles",
+   "noc": "USA",
+   "sex": "M",
+   "value": 9.784,
+   "medal": "Gold"
+  },
+  {
+   "athlete": "Kishane Thompson",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 9.789,
+   "medal": "Silver"
+  },
+  {
+   "athlete": "Fred Kerley",
+   "noc": "USA",
+   "sex": "M",
+   "value": 9.81,
+   "medal": "Bronze"
+  },
+  {
+   "athlete": "Oblique Seville",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 9.81,
+   "medal": null
+  },
+  {
+   "athlete": "Akani Simbine",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 9.82,
+   "medal": null
+  },
+  {
+   "athlete": "Lamont Marcell Jacobs",
+   "noc": "ITA",
+   "sex": "M",
+   "value": 9.85,
+   "medal": null
+  },
+  {
+   "athlete": "Letsile Tebogo",
+   "noc": "BOT",
+   "sex": "M",
+   "value": 9.86,
+   "medal": null
+  },
+  {
+   "athlete": "Kenny Bednarek",
+   "noc": "USA",
+   "sex": "M",
+   "value": 9.88,
+   "medal": null
+  },
+  {
+   "athlete": "Benjamin Richardson",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 9.95,
+   "medal": null
+  },
+  {
+   "athlete": "Abdul Hakim Sani Brown",
+   "noc": "JPN",
+   "sex": "M",
+   "value": 9.96,
+   "medal": null
+  },
+  {
+   "athlete": "Louie Hinchliffe",
+   "noc": "GBR",
+   "sex": "M",
+   "value": 9.97,
+   "medal": null
+  },
+  {
+   "athlete": "Andre De Grasse",
+   "noc": "CAN",
+   "sex": "M",
+   "value": 9.98,
+   "medal": null
+  },
+  {
+   "athlete": "Emmanuel Eseme",
+   "noc": "CMR",
+   "sex": "M",
+   "value": 9.98,
+   "medal": null
+  },
+  {
+   "athlete": "Zharnel Hughes",
+   "noc": "GBR",
+   "sex": "M",
+   "value": 10.01,
+   "medal": null
+  },
+  {
+   "athlete": "Kayinsola Ajayi",
+   "noc": "NGR",
+   "sex": "M",
+   "value": 10.02,
+   "medal": null
+  },
+  {
+   "athlete": "Shaun Maswanganyi",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 10.02,
+   "medal": null
+  },
+  {
+   "athlete": "Abdul-Rasheed Saminu",
+   "noc": "GHA",
+   "sex": "M",
+   "value": 10.05,
+   "medal": null
+  },
+  {
+   "athlete": "Ackeem Blake",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 10.06,
+   "medal": null
+  },
+  {
+   "athlete": "Benjamin Azamati-Kwaku",
+   "noc": "GHA",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null
+  },
+  {
+   "athlete": "Emmanuel Matadi",
+   "noc": "LBR",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null
+  },
+  {
+   "athlete": "Favour Ashe",
+   "noc": "NGR",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null
+  },
+  {
+   "athlete": "Ferdinand Omanyala",
+   "noc": "KEN",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null
+  },
+  {
+   "athlete": "Reynaldo Espinosa",
+   "noc": "CUB",
+   "sex": "M",
+   "value": 10.11,
+   "medal": null
+  },
+  {
+   "athlete": "Chituru Ali",
+   "noc": "ITA",
+   "sex": "M",
+   "value": 10.12,
+   "medal": null
+  },
+  {
+   "athlete": "Puripol Boonson",
+   "noc": "THA",
+   "sex": "M",
+   "value": 10.13,
+   "medal": null
+  },
+  {
+   "athlete": "Rikkoi Brathwaite",
+   "noc": "IVB",
+   "sex": "M",
+   "value": 10.13,
+   "medal": null
+  },
+  {
+   "athlete": "Joshua Hartmann",
+   "noc": "GER",
+   "sex": "M",
+   "value": 10.16,
+   "medal": null
+  },
+  {
+   "athlete": "Xie Zhenye",
+   "noc": "CHN",
+   "sex": "M",
+   "value": 10.16,
+   "medal": null
+  },
+  {
+   "athlete": "Cejhae Greene",
+   "noc": "ANT",
+   "sex": "M",
+   "value": 10.17,
+   "medal": null
+  },
+  {
+   "athlete": "Duan Asemota",
+   "noc": "CAN",
+   "sex": "M",
+   "value": 10.17,
+   "medal": null
+  },
+  {
+   "athlete": "Ryuichiro Sakai",
+   "noc": "JPN",
+   "sex": "M",
+   "value": 10.17,
+   "medal": null
+  },
+  {
+   "athlete": "Felipe Bardi",
+   "noc": "BRA",
+   "sex": "M",
+   "value": 10.18,
+   "medal": null
+  },
+  {
+   "athlete": "Hassan Taftian",
+   "noc": "IRI",
+   "sex": "M",
+   "value": 10.18,
+   "medal": null
+  },
+  {
+   "athlete": "Akihiro Higashida",
+   "noc": "JPN",
+   "sex": "M",
+   "value": 10.19,
+   "medal": null
+  },
+  {
+   "athlete": "Gary Noa Bibi",
+   "noc": "MRI",
+   "sex": "M",
+   "value": 10.19,
+   "medal": null
+  },
+  {
+   "athlete": "Joshua Azzopardi",
+   "noc": "AUS",
+   "sex": "M",
+   "value": 10.2,
+   "medal": null
+  },
+  {
+   "athlete": "Ebrima Camara",
+   "noc": "GAM",
+   "sex": "M",
+   "value": 10.21,
+   "medal": null
+  },
+  {
+   "athlete": "Owen Ansah",
+   "noc": "GER",
+   "sex": "M",
+   "value": 10.22,
+   "medal": null
+  },
+  {
+   "athlete": "Davonte Howell",
+   "noc": "CAY",
+   "sex": "M",
+   "value": 10.232,
+   "medal": null
+  },
+  {
+   "athlete": "Henrik Larsson",
+   "noc": "SWE",
+   "sex": "M",
+   "value": 10.233,
+   "medal": null
+  },
+  {
+   "athlete": "Wanya McCoy",
+   "noc": "BAH",
+   "sex": "M",
+   "value": 10.24,
+   "medal": null
+  },
+  {
+   "athlete": "Ali Anwar Al-Balushi",
+   "noc": "OMA",
+   "sex": "M",
+   "value": 10.26,
+   "medal": null
+  },
+  {
+   "athlete": "Christopher Borzor",
+   "noc": "HAI",
+   "sex": "M",
+   "value": 10.26,
+   "medal": null
+  },
+  {
+   "athlete": "Lalu Muhammad Zohri",
+   "noc": "INA",
+   "sex": "M",
+   "value": 10.26,
+   "medal": null
+  },
+  {
+   "athlete": "Rohan Browning",
+   "noc": "AUS",
+   "sex": "M",
+   "value": 10.29,
+   "medal": null
+  },
+  {
+   "athlete": "Ronal Longa",
+   "noc": "COL",
+   "sex": "M",
+   "value": 10.29,
+   "medal": null
+  },
+  {
+   "athlete": "Arthur Cissé",
+   "noc": "CIV",
+   "sex": "M",
+   "value": 10.31,
+   "medal": null
+  },
+  {
+   "athlete": "Devin Augustine",
+   "noc": "TTO",
+   "sex": "M",
+   "value": 10.31,
+   "medal": null
+  },
+  {
+   "athlete": "Marcos dos Santos",
+   "noc": "ANG",
+   "sex": "M",
+   "value": 10.31,
+   "medal": null
+  },
+  {
+   "athlete": "Terrence Jones",
+   "noc": "BAH",
+   "sex": "M",
+   "value": 10.31,
+   "medal": null
+  },
+  {
+   "athlete": "Naquille Harris",
+   "noc": "SKN",
+   "sex": "M",
+   "value": 10.33,
+   "medal": null
+  },
+  {
+   "athlete": "Arturo Deliser",
+   "noc": "PAN",
+   "sex": "M",
+   "value": 10.34,
+   "medal": null
+  },
+  {
+   "athlete": "Kayhan Özer",
+   "noc": "TUR",
+   "sex": "M",
+   "value": 10.34,
+   "medal": null
+  },
+  {
+   "athlete": "Erik Cardoso",
+   "noc": "BRA",
+   "sex": "M",
+   "value": 10.344,
+   "medal": null
+  },
+  {
+   "athlete": "Jhonny Rentería",
+   "noc": "COL",
+   "sex": "M",
+   "value": 10.38,
+   "medal": null
+  },
+  {
+   "athlete": "Sibusiso Matsenjwa",
+   "noc": "SWZ",
+   "sex": "M",
+   "value": 10.39,
+   "medal": null
+  },
+  {
+   "athlete": "Simon Hansen",
+   "noc": "DEN",
+   "sex": "M",
+   "value": 10.39,
+   "medal": null
+  },
+  {
+   "athlete": "Emanuel Archibald",
+   "noc": "GUY",
+   "sex": "M",
+   "value": 10.4,
+   "medal": null
+  },
+  {
+   "athlete": "José González",
+   "noc": "DOM",
+   "sex": "M",
+   "value": 10.4,
+   "medal": null
+  },
+  {
+   "athlete": "Muhammad Azeem Fahmi",
+   "noc": "MAS",
+   "sex": "M",
+   "value": 10.42,
+   "medal": null
+  },
+  {
+   "athlete": "Marc Brian Louis",
+   "noc": "SGP",
+   "sex": "M",
+   "value": 10.43,
+   "medal": null
+  },
+  {
+   "athlete": "Hachim Maaroufou",
+   "noc": "COM",
+   "sex": "M",
+   "value": 10.44,
+   "medal": null
+  },
+  {
+   "athlete": "Paulo André",
+   "noc": "BRA",
+   "sex": "M",
+   "value": 10.46,
+   "medal": null
+  },
+  {
+   "athlete": "Taha Hussein Yaseen",
+   "noc": "IRQ",
+   "sex": "M",
+   "value": 10.5,
+   "medal": null
+  },
+  {
+   "athlete": "Dylan Sicobo",
+   "noc": "SEY",
+   "sex": "M",
+   "value": 10.51,
+   "medal": null
+  },
+  {
+   "athlete": "Ibadulla Adam",
+   "noc": "MDV",
+   "sex": "M",
+   "value": 10.55,
+   "medal": null
+  },
+  {
+   "athlete": "Dorian Keletela",
+   "noc": "EOR",
+   "sex": "M",
+   "value": 10.58,
+   "medal": null
+  },
+  {
+   "athlete": "Markus Fuchs",
+   "noc": "AUT",
+   "sex": "M",
+   "value": 10.59,
+   "medal": null
+  },
+  {
+   "athlete": "Wissy Frank Hoye",
+   "noc": "GAB",
+   "sex": "M",
+   "value": 10.59,
+   "medal": null
+  },
+  {
+   "athlete": "Franko Burraj",
+   "noc": "ALB",
+   "sex": "M",
+   "value": 10.596,
+   "medal": null
+  },
+  {
+   "athlete": "Favoris Muzrapov",
+   "noc": "TJK",
+   "sex": "M",
+   "value": 10.597,
+   "medal": null
+  },
+  {
+   "athlete": "Felix Diu",
+   "noc": "HKG",
+   "sex": "M",
+   "value": 10.62,
+   "medal": null
+  },
+  {
+   "athlete": "Jalen Lisse",
+   "noc": "SUR",
+   "sex": "M",
+   "value": 10.64,
+   "medal": null
+  },
+  {
+   "athlete": "Sha Mahmood Noor Zahi",
+   "noc": "AFG",
+   "sex": "M",
+   "value": 10.64,
+   "medal": null
+  },
+  {
+   "athlete": "Fodé Sissoko",
+   "noc": "MLI",
+   "sex": "M",
+   "value": 10.66,
+   "medal": null
+  },
+  {
+   "athlete": "Beppe Grillo",
+   "noc": "MLT",
+   "sex": "M",
+   "value": 10.69,
+   "medal": null
+  },
+  {
+   "athlete": "Imranur Rahman",
+   "noc": "BAN",
+   "sex": "M",
+   "value": 10.727,
+   "medal": null
+  },
+  {
+   "athlete": "Waisake Tewa",
+   "noc": "FIJ",
+   "sex": "M",
+   "value": 10.729,
+   "medal": null
+  },
+  {
+   "athlete": "Didier Kiki",
+   "noc": "BEN",
+   "sex": "M",
+   "value": 10.755,
+   "medal": null
+  },
+  {
+   "athlete": "Hervé Toumandji",
+   "noc": "CAF",
+   "sex": "M",
+   "value": 10.76,
+   "medal": null
+  },
+  {
+   "athlete": "Melique García",
+   "noc": "HON",
+   "sex": "M",
+   "value": 10.76,
+   "medal": null
+  },
+  {
+   "athlete": "Seco Camará",
+   "noc": "GBS",
+   "sex": "M",
+   "value": 10.76,
+   "medal": null
+  },
+  {
+   "athlete": "Rija Vatomanga Gardiner",
+   "noc": "MAD",
+   "sex": "M",
+   "value": 10.82,
+   "medal": null
+  },
+  {
+   "athlete": "Joseph Green",
+   "noc": "GUM",
+   "sex": "M",
+   "value": 10.85,
+   "medal": null
+  },
+  {
+   "athlete": "Muhammad Ar-Rasyid",
+   "noc": "BRU",
+   "sex": "M",
+   "value": 10.86,
+   "medal": null
+  },
+  {
+   "athlete": "Winzar Kakiouea",
+   "noc": "NRO",
+   "sex": "M",
+   "value": 11.15,
+   "medal": null
+  },
+  {
+   "athlete": "Shaun Gill",
+   "noc": "BIZ",
+   "sex": "M",
+   "value": 11.17,
+   "medal": null
+  },
+  {
+   "athlete": "Kenaz Kaniwete",
+   "noc": "KIR",
+   "sex": "M",
+   "value": 11.29,
+   "medal": null
+  },
+  {
+   "athlete": "William Reed",
+   "noc": "MHL",
+   "sex": "M",
+   "value": 11.29,
+   "medal": null
+  },
+  {
+   "athlete": "Karalo Maibuca",
+   "noc": "TUV",
+   "sex": "M",
+   "value": 11.3,
+   "medal": null
+  },
+  {
+   "athlete": "Manuel Ataíde",
+   "noc": "TLS",
+   "sex": "M",
+   "value": 11.35,
+   "medal": null
+  },
+  {
+   "athlete": "Oliwer Wdowik",
+   "noc": "POL",
+   "sex": "M",
+   "value": 11.53,
+   "medal": null
+  },
+  {
+   "athlete": "Samer Al-Yafaee",
+   "noc": "YEM",
+   "sex": "M",
+   "value": 11.54,
+   "medal": null
+  },
+  {
+   "athlete": "Scott James Fiti",
+   "noc": "FSM",
+   "sex": "M",
+   "value": 11.61,
+   "medal": null
+  },
+  {
+   "athlete": "Remigio Santander Villarubia",
+   "noc": "GEQ",
+   "sex": "M",
+   "value": 11.65,
+   "medal": null
+  },
+  {
+   "athlete": "Darko Pešić",
+   "noc": "MNE",
+   "sex": "M",
+   "value": 11.85,
+   "medal": null
+  },
+  {
+   "athlete": "Ahmed Essabai",
+   "noc": "LBA",
+   "sex": "M",
+   "value": 11.89,
+   "medal": null
+  },
+  {
+   "athlete": "Maleselo Fufofuka",
+   "noc": "TGA",
+   "sex": "M",
+   "value": 12.11,
+   "medal": null
+  }
+ ]
+}

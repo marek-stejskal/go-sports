@@ -1,0 +1,10 @@
+# scraper cache & bytecode
+scraper/cache/
+scraper/__pycache__/
+__pycache__/
+
+# local env / os
+.env
+.DS_Store
+Thumbs.db
+node_modules/

@@ -1,0 +1,49 @@
+:root{
+  --men:#2b6cb0; --women:#c5305a; --ink:#1a202c; --muted:#64748b;
+  --line:#e2e8f0; --bg:#f7f9fc; --card:#fff;
+  --gold:#d4af37; --silver:#aab2bd; --bronze:#cd7f32;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+header{background:linear-gradient(135deg,#1a202c,#2d3748);color:#fff;padding:28px 20px}
+header h1{margin:0 0 8px;font-size:1.7rem}
+header .sub{margin:0;max-width:70ch;color:#e2e8f0}
+main{max-width:960px;margin:0 auto;padding:22px 18px 60px}
+
+.controls{display:flex;gap:16px;align-items:center;margin:6px 0 14px}
+.check{font-size:.95rem;color:var(--ink);cursor:pointer}
+.check input{vertical-align:middle;margin-right:6px}
+
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:10px 0 18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column}
+.stat-v{font-size:1.15rem;font-weight:700}
+.stat-l{font-size:.74rem;color:var(--muted);margin-top:2px}
+.err{color:#b91c1c}
+
+.chart-card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 12px 8px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+#chart{width:100%;height:auto;display:block}
+.grid{stroke:var(--line);stroke-width:1}
+.axis{stroke:#94a3b8;stroke-width:1}
+.tick{fill:var(--muted);font-size:11px}
+.axis-title{fill:var(--muted);font-size:12px}
+.col-label{font-size:14px;font-weight:700}
+.col-label.m{fill:var(--men)} .col-label.f{fill:var(--women)}
+.ref{stroke-dasharray:4 4;stroke-width:1.2;opacity:.7}
+.ref-label{font-size:11px;font-weight:600}
+.pt{cursor:pointer}
+
+.legend{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;margin:10px 0 4px;font-size:.85rem;color:var(--muted)}
+.key::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.key.m::before{background:var(--men)}
+.key.f::before{background:var(--women)}
+.key.medal::before{background:none;border:2px solid var(--gold);width:9px;height:9px}
+
+.note{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px}
+.note h2{margin-top:0;font-size:1.1rem}
+.note li{margin:6px 0}
+.muted{color:var(--muted);font-size:.85rem}
+.m-gold{color:var(--gold);font-weight:600}.m-silver{color:var(--silver);font-weight:600}.m-bronze{color:var(--bronze);font-weight:600}
+a{color:var(--men)}
+
+.tooltip{position:absolute;pointer-events:none;background:#111827;color:#fff;padding:7px 10px;border-radius:8px;font-size:.82rem;z-index:10;box-shadow:0 4px 14px rgba(0,0,0,.25);max-width:240px}
+.tooltip[hidden]{display:none}

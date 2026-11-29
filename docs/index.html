@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MuÅ¾i vs. Å¾eny na olympiÃ¡dÄ› 2024 â€” 100 m</title>
+<meta name="description" content="JednoduchÃ© porovnÃ¡nÃ­ muÅ¾skÃ½ch a Å¾enskÃ½ch vÃ½konÅ¯ na 100 m na OlympijskÃ½ch hrÃ¡ch PaÅ™Ã­Å¾ 2024. KaÅ¾dÃ½ bod = jeden sportovec, objektivnÃ­ Äas v sekundÃ¡ch, medaile vyznaÄenÃ©.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>MuÅ¾i vs. Å¾eny na olympiÃ¡dÄ›</h1>
+  <p class="sub">
+    ObjektivnÃ­ vÃ½kon = <strong>Äas v sekundÃ¡ch</strong>, Å¾Ã¡dnÃ© body od rozhodÄÃ­ch, Å¾Ã¡dnÃ© druÅ¾stva.
+    OlympijskÃ© hry <strong>PaÅ™Ã­Å¾ 2024</strong>, disciplÃ­na <strong>100 metrÅ¯</strong>.
+    KaÅ¾dÃ½ bod je jeden sportovec; na ose je jeho nejlepÅ¡Ã­ vÃ½kon na tÄ›chto hrÃ¡ch.
+  </p>
+</header>
+
+<main>
+  <div class="controls">
+    <label class="check"><input type="checkbox" id="chk-medals" checked> vyznaÄit medaile</label>
+  </div>
+
+  <div id="stats" class="stats"></div>
+
+  <div class="chart-card">
+    <svg id="chart" viewBox="0 0 900 460" role="img" aria-label="RozloÅ¾enÃ­ vÃ½sledkÅ¯ na 100 m muÅ¾Å¯ a Å¾en, PaÅ™Ã­Å¾ 2024"></svg>
+    <div class="legend">
+      <span class="key m">muÅ¾i</span>
+      <span class="key f">Å¾eny</span>
+      <span class="key medal">krouÅ¾ek = medaile (zlato / stÅ™Ã­bro / bronz)</span>
+    </div>
+  </div>
+
+  <section class="note">
+    <h2>Jak ÄÃ­st</h2>
+    <ul>
+      <li>SvislÃ¡ osa = Äas (sekundy), <strong>nÃ­Å¾ = rychlejÅ¡Ã­ = lepÅ¡Ã­</strong>. VÅ¡echny muÅ¾e a Å¾eny najednou,
+          aby byl vidÄ›t <strong>pÅ™ekryv</strong> obou skupin.</li>
+      <li>KaÅ¾dÃ½ bod = jeden sportovec, nejlepÅ¡Ã­ vÃ½kon ze vÅ¡ech jeho kol; ne jen medailistÃ©. Bez platnÃ©ho vÃ½sledku bod nenÃ­.</li>
+      <li>Medaile jen decentnÄ› krouÅ¾kem: <span class="m-gold">zlato</span>, <span class="m-silver">stÅ™Ã­bro</span>,
+          <span class="m-bronze">bronz</span>, zvlÃ¡Å¡Å¥ pro muÅ¾e a Å¾eny. NajeÄ myÅ¡Ã­ pro jmÃ©no a vÃ½sledek.</li>
+      <li>Jen sporty s ÄÃ­selnou mÄ›rou; Å¾Ã¡dnÃ© tÃ½my, Å¡tafety, â€žproti sobÄ›â€œ, ani hodnocenÃ­ kreativity.
+          StejnÃ¡ disciplÃ­na a vzdÃ¡lenost pro oba pohlavÃ­.</li>
+    </ul>
+    <p class="muted">Zdroj dat: <a href="https://www.olympedia.org/event_names/40" target="_blank" rel="noopener">Olympedia.org</a>,
+      vÃ½sledky PaÅ™Ã­Å¾ 2024, 100 metres (Men/Women). Hodnoty bez dodateÄnÃ© korekce.</p>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
+
