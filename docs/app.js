@@ -134,6 +134,56 @@
     svg.appendChild(el("line", { x1: x(minYear), y1: y(reg.a + reg.b * minYear), x2: x(maxYear), y2: y(reg.a + reg.b * maxYear), class: "trend", stroke: color }));
   }
 
+  // ---------- CHART: beeswarm BY YEAR ----------
+  // x = year of Olympic Games; per year two swarms (men + women) on shared unified value axis; medals ringed.
+  function drawBeeswarmYear(recs, men, women, showMedals) {
+    var dom = valueDomain(recs), yMin = dom[0], yMax = dom[1], y = makeY(yMin, yMax);
+    yAxis(yMin, yMax, y);
+    xTitle("year of Olympic Games - beeswarm per year (men + women)");
+
+    var years = recs.map(function (r) { return r.year; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort(function (a, b) { return a - b; });
+    var n = years.length, bandW = plotW / n;
+    var subW = bandW * 0.42, R = Math.max(2, Math.min(4, bandW / 9));
+    var mOff = -bandW * 0.21, fOff = bandW * 0.21;
+
+    function yearX(yr) { return M.left + (years.indexOf(yr) + 0.5) * bandW; }
+    // vertical separators per year + ticks
+    years.forEach(function (yr, i) {
+      if (i > 0) svg.appendChild(el("line", { x1: M.left + i * bandW, y1: M.top, x2: M.left + i * bandW, y2: M.top + plotH, class: "grid vgrid" }));
+      svg.appendChild(el("text", { x: yearX(yr), y: M.top + plotH + 22, "text-anchor": "middle", class: "tick" }, String(yr)));
+    });
+    svg.appendChild(el("line", { x1: M.left, y1: M.top + plotH, x2: W - M.right, y2: M.top + plotH, class: "axis" }));
+
+    // group by year + sex
+    function group(arr, sex) { return arr.filter(function (r) { return r.sex === sex; }); }
+
+    years.forEach(function (yr) {
+      var baseX = yearX(yr);
+      swarmGroup(group(men, "M").filter(function (r) { return r.year === yr; }), baseX + mOff, MEN, showMedals);
+      swarmGroup(group(women, "F").filter(function (r) { return r.year === yr; }), baseX + fOff, WOMEN, showMedals);
+    });
+
+    function swarmGroup(arr, cx, color, showMedals) {
+      var pts = arr.slice().sort(function (a, b) { return a.value - b.value; }), placed = [];
+      pts.forEach(function (r) {
+        var yy = y(r.value), off = 0, k = 0;
+        while (k < 1000) {
+          var cand = k === 0 ? 0 : (k % 2 ? 1 : -1) * Math.ceil(k / 2) * (R * 2 + 0.5), ok = true;
+          for (var i = 0; i < placed.length; i++) { var dx = (cx + cand) - placed[i].cx, dy = yy - placed[i].cy; if (dx * dx + dy * dy < (R * 2 + 0.35) * (R * 2 + 0.35)) { ok = false; break; } }
+          if (ok && Math.abs(cand) <= subW / 2) { off = cand; break; }
+          k++;
+        }
+        var cxp = cx + off; placed.push({ cx: cxp, cy: yy });
+        svg.appendChild(el("circle", mergePos(dataAttrs(r), cxp, yy, R, color)));
+        if (showMedals && r.medal && MEDAL[r.medal]) {
+          var a = dataAttrs(r), ring = {}; for (var kk in a) ring[kk] = a[kk];
+          ring.cx = cxp; ring.cy = yy; ring.r = R + 3; ring.fill = "none"; ring.stroke = MEDAL[r.medal]; ring["stroke-width"] = 1.8; ring["class"] = "pt medal-ring";
+          svg.appendChild(el("circle", ring));
+        }
+      });
+    }
+  }
+
   // ---------- CHART: beeswarm ----------
   function drawBeeswarm(recs, men, women, showMedals) {
     var dom = valueDomain(recs), yMin = dom[0], yMax = dom[1];
@@ -265,7 +315,8 @@
     var type = selChart ? selChart.value : "scatter", showMedals = chkMedals && chkMedals.checked, showTrend = chkTrend && chkTrend.checked;
     svg.innerHTML = "";
     if (recs.length === 0) { svg.appendChild(el("text", { x: W / 2, y: H / 2, "text-anchor": "middle", class: "tick" }, "no data")); renderStats(men, women, recs); return; }
-    if (type === "beeswarm") drawBeeswarm(recs, men, women, showMedals);
+    if (type === "beeswarmYear") drawBeeswarmYear(recs, men, women, showMedals);
+    else if (type === "beeswarm") drawBeeswarm(recs, men, women, showMedals);
     else if (type === "box") drawBox(recs, men, women);
     else if (type === "histogram") drawHistogram(recs, men, women);
     else if (type === "ecdf") drawEcdf(recs, men, women);

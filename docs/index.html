@@ -25,7 +25,8 @@
     </label>
     <label>Chart type
       <select id="sel-chart">
-        <option value="scatter" selected>Scatter by year</option>
+        <option value="beeswarmYear" selected>Beeswarm by year (default)</option>
+        <option value="scatter">Scatter by year</option>
         <option value="beeswarm">Beeswarm (men vs women)</option>
         <option value="box">Box plot per sex</option>
         <option value="histogram">Histogram per sex</option>
@@ -60,7 +61,7 @@
     is better</strong>). To remove that inconsistency, the performance axis is <strong>always oriented so that "better"
     is at the BOTTOM</strong> ("better at bottom"). <strong>Numbers stay honest</strong>: metres in metres, seconds in
     seconds, nothing converted to the other; the raw value is always in the tooltip and statistics. (Distribution views
-    - histogram/ECDF - keep their own counting axis; see below.) In <em>scatter/beeswarm/box</em> the performance axis
+    - histogram/ECDF - keep their own counting axis; see below.) In <em>scatter/beeswarm-by-year/beeswarm/box</em> the performance axis
     is the <strong>vertical</strong> one (horizontal = year); in <em>histogram/ECDF</em> the performance is horizontal.
     <strong>Each event uses exactly one metric</strong>
     (e.g. discus = metres, never time); results are taken from the source as recorded.</p>
@@ -76,7 +77,10 @@
       <li><strong>Scatter by year</strong> — horizontal axis = year of Olympic Games (each Games its own grid line; no artificial
           "V"); vertical = result (time/distance); dashed lines = best man / best woman; optional <em>trend line per sex</em> (linear fit — with two
           Games just connects the clouds, read as direction, not proof).</li>
-      <li><strong>Beeswarm (men vs women)</strong> — value on the vertical axis, dots packed side-by-side ("swarm") in a men
+      <li><strong>Beeswarm by year (default)</strong> - horizontal axis = year of Olympic Games; per year a separate
+          "swarm" for men and a separate swarm for women on the shared value axis (better at bottom); dots packed so nothing
+          hides; <em>shape/density per year</em> shows concentration and the gap between sexes per Games; medals ringed.</li>
+      <li><strong>Beeswarm (men vs women)</strong> - value on the vertical axis, dots packed side-by-side ("swarm") in a men
           column and a women column so nothing hides; <em>shape/density</em> shows concentration and overlap; medals ringed.
           (Note: no year axis here — it's a pure distribution view.)</li>
       <li><strong>Box plot per sex</strong> — box = middle 50% (Q1-Q3), line = median, whiskers = min/max, faint dots = every
