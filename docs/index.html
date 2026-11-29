@@ -1,56 +1,55 @@
 ﻿<!DOCTYPE html>
-<html lang="cs">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MuÅ¾i vs. Å¾eny na olympiÃ¡dÄ› 2024 â€” 100 m</title>
-<meta name="description" content="JednoduchÃ© porovnÃ¡nÃ­ muÅ¾skÃ½ch a Å¾enskÃ½ch vÃ½konÅ¯ na 100 m na OlympijskÃ½ch hrÃ¡ch PaÅ™Ã­Å¾ 2024. KaÅ¾dÃ½ bod = jeden sportovec, objektivnÃ­ Äas v sekundÃ¡ch, medaile vyznaÄenÃ©.">
+<title>Men vs. Women at the Olympics 2024 — 100 m</title>
+<meta name="description" content="Simple comparison of men's and women's 100 m performances at the Paris 2024 Olympic Games. One dot = one athlete, objective time in seconds, medals marked.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
 <header>
-  <h1>MuÅ¾i vs. Å¾eny na olympiÃ¡dÄ›</h1>
+  <h1>Men vs. Women at the Olympics</h1>
   <p class="sub">
-    ObjektivnÃ­ vÃ½kon = <strong>Äas v sekundÃ¡ch</strong>, Å¾Ã¡dnÃ© body od rozhodÄÃ­ch, Å¾Ã¡dnÃ© druÅ¾stva.
-    OlympijskÃ© hry <strong>PaÅ™Ã­Å¾ 2024</strong>, disciplÃ­na <strong>100 metrÅ¯</strong>.
-    KaÅ¾dÃ½ bod je jeden sportovec; na ose je jeho nejlepÅ¡Ã­ vÃ½kon na tÄ›chto hrÃ¡ch.
+    Objective performance = <strong>time in seconds</strong>, no judges' scores, no teams.
+    Olympic Games <strong>Paris 2024</strong>, event <strong>100 metres</strong>.
+    Each dot is one athlete; the axis shows their best result at these Games.
   </p>
 </header>
 
 <main>
   <div class="controls">
-    <label class="check"><input type="checkbox" id="chk-medals" checked> vyznaÄit medaile</label>
+    <label class="check"><input type="checkbox" id="chk-medals" checked> mark medals</label>
   </div>
 
   <div id="stats" class="stats"></div>
 
   <div class="chart-card">
-    <svg id="chart" viewBox="0 0 900 460" role="img" aria-label="RozloÅ¾enÃ­ vÃ½sledkÅ¯ na 100 m muÅ¾Å¯ a Å¾en, PaÅ™Ã­Å¾ 2024"></svg>
+    <svg id="chart" viewBox="0 0 900 460" role="img" aria-label="Distribution of 100 m results, men and women, Paris 2024"></svg>
     <div class="legend">
-      <span class="key m">muÅ¾i</span>
-      <span class="key f">Å¾eny</span>
-      <span class="key medal">krouÅ¾ek = medaile (zlato / stÅ™Ã­bro / bronz)</span>
+      <span class="key m">men</span>
+      <span class="key f">women</span>
+      <span class="key medal">ring = medal (gold / silver / bronze)</span>
     </div>
   </div>
 
   <section class="note">
-    <h2>Jak ÄÃ­st</h2>
+    <h2>How to read it</h2>
     <ul>
-      <li>SvislÃ¡ osa = Äas (sekundy), <strong>nÃ­Å¾ = rychlejÅ¡Ã­ = lepÅ¡Ã­</strong>. VÅ¡echny muÅ¾e a Å¾eny najednou,
-          aby byl vidÄ›t <strong>pÅ™ekryv</strong> obou skupin.</li>
-      <li>KaÅ¾dÃ½ bod = jeden sportovec, nejlepÅ¡Ã­ vÃ½kon ze vÅ¡ech jeho kol; ne jen medailistÃ©. Bez platnÃ©ho vÃ½sledku bod nenÃ­.</li>
-      <li>Medaile jen decentnÄ› krouÅ¾kem: <span class="m-gold">zlato</span>, <span class="m-silver">stÅ™Ã­bro</span>,
-          <span class="m-bronze">bronz</span>, zvlÃ¡Å¡Å¥ pro muÅ¾e a Å¾eny. NajeÄ myÅ¡Ã­ pro jmÃ©no a vÃ½sledek.</li>
-      <li>Jen sporty s ÄÃ­selnou mÄ›rou; Å¾Ã¡dnÃ© tÃ½my, Å¡tafety, â€žproti sobÄ›â€œ, ani hodnocenÃ­ kreativity.
-          StejnÃ¡ disciplÃ­na a vzdÃ¡lenost pro oba pohlavÃ­.</li>
+      <li>Vertical axis = time (seconds); <strong>lower = faster = better</strong>. All men and women at once,
+          so the <strong>overlap</strong> of the two groups is visible.</li>
+      <li>Each dot = one athlete, best result across all their rounds; not just medallists. No point without a valid result.</li>
+      <li>Medals marked subtly with a ring: <span class="m-gold">gold</span>, <span class="m-silver">silver</span>,
+          <span class="m-bronze">bronze</span>, separately for men and women. Hover for name and result.</li>
+      <li>Only sports with an objective numeric measure; no teams, relays, head-to-head "versus", or creative scoring.
+          Same event and distance for both sexes.</li>
     </ul>
-    <p class="muted">Zdroj dat: <a href="https://www.olympedia.org/event_names/40" target="_blank" rel="noopener">Olympedia.org</a>,
-      vÃ½sledky PaÅ™Ã­Å¾ 2024, 100 metres (Men/Women). Hodnoty bez dodateÄnÃ© korekce.</p>
+    <p class="muted">Data source: <a href="https://www.olympedia.org/event_names/40" target="_blank" rel="noopener">Olympedia.org</a>,
+      Paris 2024 results, 100 metres (Men/Women). Values used as recorded, without extra correction.</p>
   </section>
 </main>
 
 <script src="app.js"></script>
 </body>
 </html>
-

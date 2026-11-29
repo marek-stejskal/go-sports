@@ -1,4 +1,4 @@
-/* Muži vs. ženy na olympiádě 2024 — 100 m. Jednoduchý statický scatter, žádné závislosti. */
+/* Men vs. Women at the Olympics 2024 - 100 m. Simple static scatter, no dependencies. */
 (function () {
   "use strict";
 
@@ -22,7 +22,7 @@
   }
 
   function fmt(v) {
-    // čas v sekundách -> "9.85" nebo "1:23.45"
+    // seconds -> "9.85" or "1:23.45"
     var r = Math.round(v * 100) / 100;
     if (r < 60) return (Math.round(r * 100) / 100).toString();
     var m = Math.floor(r / 60), s = r - m * 60;
@@ -49,7 +49,7 @@
     var pad = (hi - lo) * 0.06 || 0.5;
     var yMin = lo - pad, yMax = hi + pad;
 
-    // better = lower time -> we draw natural axis (lower at bottom). "Lepší níže".
+    // lower time is better; natural axis, lower at bottom.
     function y(v) { return M.top + (1 - (v - yMin) / (yMax - yMin)) * plotH; }
 
     svg.innerHTML = "";
@@ -75,12 +75,12 @@
     svg.appendChild(el("line", { x1: M.left, y1: M.top + plotH, x2: W - M.right, y2: M.top + plotH, class: "axis" }));
 
     // y axis title
-    var yt = el("text", { x: 16, y: M.top + plotH / 2, class: "axis-title", transform: "rotate(-90 16 " + (M.top + plotH / 2) + ")" }, "čas (s) — níž je lépe");
+    var yt = el("text", { x: 16, y: M.top + plotH / 2, class: "axis-title", transform: "rotate(-90 16 " + (M.top + plotH / 2) + ")" }, "time (s) - lower is better");
     svg.appendChild(yt);
 
     // column labels
-    svg.appendChild(el("text", { x: menCx, y: M.top + plotH + 28, "text-anchor": "middle", class: "col-label m" }, "muži (" + men.length + ")"));
-    svg.appendChild(el("text", { x: womenCx, y: M.top + plotH + 28, "text-anchor": "middle", class: "col-label f" }, "ženy (" + women.length + ")"));
+    svg.appendChild(el("text", { x: menCx, y: M.top + plotH + 28, "text-anchor": "middle", class: "col-label m" }, "men (" + men.length + ")"));
+    svg.appendChild(el("text", { x: womenCx, y: M.top + plotH + 28, "text-anchor": "middle", class: "col-label f" }, "women (" + women.length + ")"));
 
     // reference lines: best overall per sex
     function bestLine(arr, color, label, dy) {
@@ -90,8 +90,8 @@
       svg.appendChild(el("line", { x1: M.left, y1: yy, x2: W - M.right, y2: yy, class: "ref", stroke: color }));
       svg.appendChild(el("text", { x: W - M.right, y: yy - 5 + dy, "text-anchor": "end", class: "ref-label", fill: color }, label + " " + fmt(b)));
     }
-    bestLine(men, MEN, "nejlepší muž", 0);
-    bestLine(women, WOMEN, "nejlepší žena", 13);
+    bestLine(men, MEN, "best man", 0);
+    bestLine(women, WOMEN, "best woman", 13);
 
     // points with deterministic jitter within each column; medalists drawn on top
     drawPointsSex(men, menCx, MEN, colW);
@@ -126,7 +126,7 @@
     var sM = statsFor(men), sF = statsFor(women);
     var overlap = null;
     if (sM && sF) {
-      // kolik žen spadne do rozmezí mužů
+      // how many women fall inside the men's value range
       var worstMen = sM.worst, bestMen = sM.best;
       var inside = women.filter(function (r) { return r.value >= bestMen && r.value <= worstMen; }).length;
       overlap = women.length ? Math.round(100 * inside / women.length) : 0;
@@ -134,13 +134,13 @@
 
     function card(label, val) { return '<div class="stat"><span class="stat-v">' + val + '</span><span class="stat-l">' + label + '</span></div>'; }
     var html = "";
-    html += card("mužů", sM ? sM.n : 0);
-    html += card("žen", sF ? sF.n : 0);
-    html += card("nejlepší muž", sM ? fmt(sM.best) + " s" : "–");
-    html += card("nejlepší žena", sF ? fmt(sF.best) + " s" : "–");
-    html += card("medián mužů", sM ? fmt(sM.median) + " s" : "–");
-    html += card("medián žen", sF ? fmt(sF.median) + " s" : "–");
-    html += card("překryv (ženy v rozmezí mužů)", overlap == null ? "–" : overlap + " %");
+    html += card("men", sM ? sM.n : 0);
+    html += card("women", sF ? sF.n : 0);
+    html += card("best man", sM ? fmt(sM.best) + " s" : "-");
+    html += card("best woman", sF ? fmt(sF.best) + " s" : "-");
+    html += card("median men", sM ? fmt(sM.median) + " s" : "-");
+    html += card("median women", sF ? fmt(sF.median) + " s" : "-");
+    html += card("overlap (women within men's range)", overlap == null ? "-" : overlap + " %");
     statsEl.innerHTML = html;
   }
 
@@ -154,7 +154,7 @@
     var noc = t.getAttribute("data-noc") || "";
     var val = parseFloat(t.getAttribute("data-value"));
     var medal = t.getAttribute("data-medal");
-    var medalTxt = medal === "Gold" ? " · zlato" : medal === "Silver" ? " · stříbro" : medal === "Bronze" ? " · bronz" : "";
+    var medalTxt = medal === "Gold" ? " - gold" : medal === "Silver" ? " - silver" : medal === "Bronze" ? " - bronze" : "";
     tip.innerHTML = "<strong>" + name + "</strong>" + (noc ? " (" + noc + ")" : "") + "<br>" + fmt(val) + " s" + medalTxt;
     tip.hidden = false;
   });
@@ -167,6 +167,6 @@
     window.__data = data;
     render(data);
   }).catch(function (err) {
-    statsEl.innerHTML = '<p class="err">Nepodařilo se načíst data.json: ' + err + "</p>";
+    statsEl.innerHTML = '<p class="err">Could not load data.json: ' + err + "</p>";
   });
 })();
