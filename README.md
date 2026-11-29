@@ -1,4 +1,4 @@
-# Muži vs. ženy na olympiádě
+﻿# Muži vs. ženy na olympiádě
 
 Jednoduchá **statická webová stránka** (žádné buildovací nástroje, žádné závislosti) porovnávající
 mužské a ženské výkony na olympijských hrách ve sportech s **objektivní, číselnou měrou**
