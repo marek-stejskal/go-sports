@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Men vs. Women at the Olympics 2024 — 100 m</title>
-<meta name="description" content="Simple comparison of men's and women's 100 m performances at the Paris 2024 Olympic Games. One dot = one athlete, objective time in seconds, medals marked.">
+<title>Men vs. Women at the Olympics — 100 m, Olympics since 2020</title>
+<meta name="description" content="Simple scatter chart comparing men's and women's 100 m performances at Olympic Games since 2020 (Tokyo 2020, Paris 2024). One dot = one athlete, objective time in seconds, medals marked.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,20 +13,21 @@
   <h1>Men vs. Women at the Olympics</h1>
   <p class="sub">
     Objective performance = <strong>time in seconds</strong>, no judges' scores, no teams.
-    Olympic Games <strong>Paris 2024</strong>, event <strong>100 metres</strong>.
-    Each dot is one athlete; the axis shows their best result at these Games.
+    Event <strong>100 metres</strong>, <strong>Olympic Games since 2020</strong> (Tokyo 2020, Paris 2024).
+    Each dot is one athlete; the axis shows their best result at those Games.
   </p>
 </header>
 
 <main>
   <div class="controls">
     <label class="check"><input type="checkbox" id="chk-medals" checked> mark medals</label>
+    <label class="check"><input type="checkbox" id="chk-trend"> trend line per sex</label>
   </div>
 
   <div id="stats" class="stats"></div>
 
   <div class="chart-card">
-    <svg id="chart" viewBox="0 0 900 460" role="img" aria-label="Distribution of 100 m results, men and women, Paris 2024"></svg>
+    <svg id="chart" viewBox="0 0 900 470" role="img" aria-label="Scatter chart: 100 m time vs year of Olympic Games, men and women"></svg>
     <div class="legend">
       <span class="key m">men</span>
       <span class="key f">women</span>
@@ -35,18 +36,26 @@
   </div>
 
   <section class="note">
-    <h2>How to read it</h2>
+    <h2>How to read this scatter plot</h2>
     <ul>
-      <li>Vertical axis = time (seconds); <strong>lower = faster = better</strong>. All men and women at once,
-          so the <strong>overlap</strong> of the two groups is visible.</li>
-      <li>Each dot = one athlete, best result across all their rounds; not just medallists. No point without a valid result.</li>
-      <li>Medals marked subtly with a ring: <span class="m-gold">gold</span>, <span class="m-silver">silver</span>,
-          <span class="m-bronze">bronze</span>, separately for men and women. Hover for name and result.</li>
+      <li><strong>Horizontal axis = year of the Olympic Games.</strong> Each Olympics gets its own vertical grid line;
+          dots are placed at the real value, not squeezed into columns.</li>
+      <li><strong>Vertical axis = time in seconds; lower = faster = better.</strong> (There is no artificial "V" shape.)</li>
+      <li><strong>One dot = one athlete</strong> (best result across all their rounds at those Games); <em>not just medallists</em>.
+          Men and women are drawn together with a tiny horizontal nudge so identical values don't hide each other.</li>
+      <li><strong>Overlap = the two clouds sharing the same time range.</strong> Where men's and women's dots sit at the
+          same height, their performances match; the <em>overlap</em> statistic above says what share of women falls
+          inside the men's range. Dashed lines mark the best man / best woman.</li>
+      <li><strong>Medals = subtle ring</strong> (<span class="m-gold">gold</span>, <span class="m-silver">silver</span>,
+          <span class="m-bronze">bronze</span>) separately for men and women; toggle above. Hover any dot for name, country,
+          year, Games, time and medal.</li>
+      <li><strong>Optional trend line per sex</strong> = simple linear fit; with two Games it just connects the two
+          averages-of-cloud positions, read it as direction, not as proof.</li>
       <li>Only sports with an objective numeric measure; no teams, relays, head-to-head "versus", or creative scoring.
           Same event and distance for both sexes.</li>
     </ul>
     <p class="muted">Data source: <a href="https://www.olympedia.org/event_names/40" target="_blank" rel="noopener">Olympedia.org</a>,
-      Paris 2024 results, 100 metres (Men/Women). Values used as recorded, without extra correction.</p>
+      100 metres (Men/Women), Olympic Games since 2020. Values used as recorded, without extra correction.</p>
   </section>
 </main>
 

@@ -1,9 +1,9 @@
-/* Men vs. Women at the Olympics 2024 - 100 m. Simple static scatter, no dependencies. */
+/* Men vs. Women at the Olympics - 100 m. Clean scatter: year (X) x time (Y), men & women together, medals, optional trends. No dependencies. */
 (function () {
   "use strict";
 
-  var W = 900, H = 460;
-  var M = { top: 30, right: 24, bottom: 70, left: 64 };
+  var W = 900, H = 470;
+  var M = { top: 30, right: 24, bottom: 64, left: 64 };
   var plotW = W - M.left - M.right;
   var plotH = H - M.top - M.bottom;
 
@@ -13,6 +13,7 @@
   var svg = document.getElementById("chart");
   var statsEl = document.getElementById("stats");
   var chkMedals = document.getElementById("chk-medals");
+  var chkTrend = document.getElementById("chk-trend");
 
   function el(name, attrs, text) {
     var n = document.createElementNS("http://www.w3.org/2000/svg", name);
@@ -36,53 +37,84 @@
     return { n: vals.length, best: vals[0], worst: vals[vals.length - 1], median: q(0.5) };
   }
 
+  // simple linear regression y = a + b*x
+  function regression(pts) {
+    var n = pts.length;
+    if (n < 2) return null;
+    var sx = 0, sy = 0, sxx = 0, sxy = 0;
+    pts.forEach(function (p) { sx += p.x; sy += p.y; sxx += p.x * p.x; sxy += p.x * p.y; });
+    var denom = n * sxx - sx * sx;
+    if (Math.abs(denom) < 1e-9) return null;
+    var b = (n * sxy - sx * sy) / denom;
+    var a = (sy - b * sx) / n;
+    return { a: a, b: b };
+  }
+
   function render(data) {
     var recs = data.records.slice();
-    var showMedals = chkMedals.checked;
+    var showMedals = chkMedals && chkMedals.checked;
+    var showTrend = chkTrend && chkTrend.checked;
 
     var men = recs.filter(function (r) { return r.sex === "M"; });
     var women = recs.filter(function (r) { return r.sex === "F"; });
 
-    // value axis
-    var all = recs.map(function (r) { return r.value; });
-    var lo = Math.min.apply(null, all), hi = Math.max.apply(null, all);
+    // domains
+    var years = recs.map(function (r) { return r.year; });
+    var minYear = Math.min.apply(null, years), maxYear = Math.max.apply(null, years);
+    if (minYear === maxYear) { minYear -= 1; maxYear += 1; }
+    var yearPad = Math.max(0.5, (maxYear - minYear) * 0.06);
+    var xMin = minYear - yearPad, xMax = maxYear + yearPad;
+
+    var allVals = recs.map(function (r) { return r.value; });
+    var lo = Math.min.apply(null, allVals), hi = Math.max.apply(null, allVals);
     var pad = (hi - lo) * 0.06 || 0.5;
     var yMin = lo - pad, yMax = hi + pad;
 
-    // lower time is better; natural axis, lower at bottom.
-    function y(v) { return M.top + (1 - (v - yMin) / (yMax - yMin)) * plotH; }
+    function x(year) { return M.left + (year - xMin) / (xMax - xMin) * plotW; }
+    function y(v) { return M.top + (1 - (v - yMin) / (yMax - yMin)) * plotH; } // lower time = better, lower on chart
 
     svg.innerHTML = "";
 
-    // two columns
-    var colW = plotW / 2;
-    var menCx = M.left + colW * 0.5;
-    var womenCx = M.left + colW * 1.5;
-
-    // gridlines + y ticks
-    var ticks = 6;
-    for (var i = 0; i <= ticks; i++) {
-      var val = yMin + (yMax - yMin) * i / ticks;
+    // horizontal grid + y ticks
+    var yticks = 6;
+    for (var i = 0; i <= yticks; i++) {
+      var val = yMin + (yMax - yMin) * i / yticks;
       var yy = y(val);
       svg.appendChild(el("line", { x1: M.left, y1: yy, x2: W - M.right, y2: yy, class: "grid" }));
       svg.appendChild(el("text", { x: M.left - 10, y: yy + 4, "text-anchor": "end", class: "tick" }, fmt(val)));
     }
 
-    // column divider
-    svg.appendChild(el("line", { x1: M.left + colW, y1: M.top, x2: M.left + colW, y2: M.top + plotH, class: "grid" }));
+    // year columns + ticks
+    var uniqYears = recs.map(function (r) { return r.year; }).filter(function (v, i, a) { return a.indexOf(v) === i; }).sort(function (a, b) { return a - b; });
+    uniqYears.forEach(function (yr) {
+      var xx = x(yr);
+      svg.appendChild(el("line", { x1: xx, y1: M.top, x2: xx, y2: M.top + plotH, class: "grid vgrid" }));
+      svg.appendChild(el("text", { x: xx, y: M.top + plotH + 22, "text-anchor": "middle", class: "tick" }, String(yr)));
+    });
 
-    // axis frame
+    // axes
     svg.appendChild(el("line", { x1: M.left, y1: M.top + plotH, x2: W - M.right, y2: M.top + plotH, class: "axis" }));
+    svg.appendChild(el("line", { x1: M.left, y1: M.top, x2: M.left, y2: M.top + plotH, class: "axis" }));
 
-    // y axis title
-    var yt = el("text", { x: 16, y: M.top + plotH / 2, class: "axis-title", transform: "rotate(-90 16 " + (M.top + plotH / 2) + ")" }, "time (s) - lower is better");
-    svg.appendChild(yt);
+    // axis titles
+    svg.appendChild(el("text", { x: M.left + plotW / 2, y: H - 8, "text-anchor": "middle", class: "axis-title" }, "year of Olympic Games"));
+    svg.appendChild(el("text", { x: 16, y: M.top + plotH / 2, class: "axis-title", transform: "rotate(-90 16 " + (M.top + plotH / 2) + ")" }, "time (s) - lower is better"));
 
-    // column labels
-    svg.appendChild(el("text", { x: menCx, y: M.top + plotH + 28, "text-anchor": "middle", class: "col-label m" }, "men (" + men.length + ")"));
-    svg.appendChild(el("text", { x: womenCx, y: M.top + plotH + 28, "text-anchor": "middle", class: "col-label f" }, "women (" + women.length + ")"));
+    // points (no jitter; true value position; slight per-sex horizontal nudge for readability when overlapping exactly)
+    function drawPoints(arr, color) {
+      var nudge = (color === MEN ? -1.2 : 1.2);
+      arr.forEach(function (r) {
+        svg.appendChild(el("circle", {
+          cx: x(r.year) + nudge, cy: y(r.value), r: 3.5, fill: color, "fill-opacity": 0.5, class: "pt",
+          "data-name": r.athlete, "data-noc": r.noc, "data-value": r.value, "data-medal": r.medal || "",
+          "data-year": r.year, "data-games": r.games || ""
+        }));
+      });
+    }
+    drawPoints(men, MEN);
+    drawPoints(women, WOMEN);
 
-    // reference lines: best overall per sex
+    // reference lines: best overall per sex (dashed)
     function bestLine(arr, color, label, dy) {
       if (!arr.length) return;
       var b = Math.min.apply(null, arr.map(function (r) { return r.value; }));
@@ -93,49 +125,47 @@
     bestLine(men, MEN, "best man", 0);
     bestLine(women, WOMEN, "best woman", 13);
 
-    // points with deterministic jitter within each column; medalists drawn on top
-    drawPointsSex(men, menCx, MEN, colW);
-    drawPointsSex(women, womenCx, WOMEN, colW);
-
-    function drawPointsSex(arr, cx, color, width) {
-      var n = arr.length;
-      var sorted = arr.slice().sort(function (a, b) { return a.value - b.value; });
-      var maxOff = width * 0.42 * 0.9;
-      sorted.forEach(function (r, idx) {
-        var yy = y(r.value);
-        var off = n > 1 ? ((idx % 2 ? 1 : -1) * (Math.floor(idx / 2) / Math.ceil(n / 2)) * maxOff) : 0;
+    // medals on top
+    if (showMedals) {
+      recs.forEach(function (r) {
+        if (!r.medal || !MEDAL[r.medal]) return;
+        var nudge = (r.sex === "M" ? -1.2 : 1.2);
         svg.appendChild(el("circle", {
-          cx: cx + off, cy: yy, r: 4, fill: color, "fill-opacity": 0.55, class: "pt",
-          "data-name": r.athlete, "data-noc": r.noc, "data-value": r.value, "data-medal": r.medal || ""
+          cx: x(r.year) + nudge, cy: y(r.value), r: 7.5, fill: "none", stroke: MEDAL[r.medal], "stroke-width": 2.2, class: "pt medal-ring",
+          "data-name": r.athlete, "data-noc": r.noc, "data-value": r.value, "data-medal": r.medal,
+          "data-year": r.year, "data-games": r.games || ""
         }));
       });
-      if (showMedals) {
-        sorted.forEach(function (r, idx) {
-          if (!r.medal || !MEDAL[r.medal]) return;
-          var yy = y(r.value);
-          var off = n > 1 ? ((idx % 2 ? 1 : -1) * (Math.floor(idx / 2) / Math.ceil(n / 2)) * maxOff) : 0;
-          svg.appendChild(el("circle", {
-            cx: cx + off, cy: yy, r: 7.5, fill: "none", stroke: MEDAL[r.medal], "stroke-width": 2.4, class: "pt medal-ring",
-            "data-name": r.athlete, "data-noc": r.noc, "data-value": r.value, "data-medal": r.medal
-          }));
-        });
-      }
     }
 
-    // stats
+    // trend lines per sex
+    if (showTrend) {
+      drawTrend(men, MEN);
+      drawTrend(women, WOMEN);
+    }
+    function drawTrend(arr, color) {
+      var pts = arr.map(function (r) { return { x: r.year, y: r.value }; });
+      var reg = regression(pts);
+      if (!reg) return;
+      var x1 = minYear, x2 = maxYear;
+      svg.appendChild(el("line", {
+        x1: x(x1), y1: y(reg.a + reg.b * x1), x2: x(x2), y2: y(reg.a + reg.b * x2),
+        class: "trend", stroke: color
+      }));
+    }
+
+    // ---- stats ----
     var sM = statsFor(men), sF = statsFor(women);
     var overlap = null;
     if (sM && sF) {
-      // how many women fall inside the men's value range
-      var worstMen = sM.worst, bestMen = sM.best;
-      var inside = women.filter(function (r) { return r.value >= bestMen && r.value <= worstMen; }).length;
+      var inside = women.filter(function (r) { return r.value >= sM.best && r.value <= sM.worst; }).length;
       overlap = women.length ? Math.round(100 * inside / women.length) : 0;
     }
-
     function card(label, val) { return '<div class="stat"><span class="stat-v">' + val + '</span><span class="stat-l">' + label + '</span></div>'; }
     var html = "";
     html += card("men", sM ? sM.n : 0);
     html += card("women", sF ? sF.n : 0);
+    html += card("years", uniqYears.length ? (uniqYears[0] + "-" + uniqYears[uniqYears.length - 1]) : "-");
     html += card("best man", sM ? fmt(sM.best) + " s" : "-");
     html += card("best woman", sF ? fmt(sF.best) + " s" : "-");
     html += card("median men", sM ? fmt(sM.median) + " s" : "-");
@@ -154,14 +184,20 @@
     var noc = t.getAttribute("data-noc") || "";
     var val = parseFloat(t.getAttribute("data-value"));
     var medal = t.getAttribute("data-medal");
+    var yr = t.getAttribute("data-year");
+    var games = t.getAttribute("data-games");
     var medalTxt = medal === "Gold" ? " - gold" : medal === "Silver" ? " - silver" : medal === "Bronze" ? " - bronze" : "";
-    tip.innerHTML = "<strong>" + name + "</strong>" + (noc ? " (" + noc + ")" : "") + "<br>" + fmt(val) + " s" + medalTxt;
+    var where = games ? (games + (yr ? "" : "")) : (yr ? ("Olympics " + yr) : "");
+    tip.innerHTML = "<strong>" + name + "</strong>" + (noc ? " (" + noc + ")" : "") + "<br>" +
+      (where ? where + "<br>" : "") + fmt(val) + " s" + medalTxt;
     tip.hidden = false;
   });
   svg.addEventListener("mousemove", function (e) { tip.style.left = (e.pageX + 12) + "px"; tip.style.top = (e.pageY + 12) + "px"; });
   svg.addEventListener("mouseout", function () { tip.hidden = true; });
 
-  chkMedals.addEventListener("change", function () { if (window.__data) render(window.__data); });
+  function rerender() { if (window.__data) render(window.__data); }
+  if (chkMedals) chkMedals.addEventListener("change", rerender);
+  if (chkTrend) chkTrend.addEventListener("change", rerender);
 
   fetch("data.json").then(function (r) { return r.json(); }).then(function (data) {
     window.__data = data;

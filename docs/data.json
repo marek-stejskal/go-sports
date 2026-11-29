@@ -3,7 +3,11 @@
  "sport": "Athletics",
  "label": "100 m",
  "name": "100 metres",
- "year": 2024,
+ "min_year": 2020,
+ "years": [
+  2020,
+  2024
+ ],
  "kind": "time",
  "unit": "s",
  "better": "min",
@@ -11,1320 +15,3001 @@
  "generated": "2026-11-29",
  "records": [
   {
-   "athlete": "Julien Alfred",
-   "noc": "LCA",
-   "sex": "F",
-   "value": 10.72,
-   "medal": "Gold"
-  },
-  {
-   "athlete": "Marie-Josée Ta Lou-Smith",
-   "noc": "CIV",
-   "sex": "F",
-   "value": 10.87,
-   "medal": null
-  },
-  {
-   "athlete": "Sha'Carri Richardson",
-   "noc": "USA",
-   "sex": "F",
-   "value": 10.87,
-   "medal": "Silver"
-  },
-  {
-   "athlete": "Tia Clayton",
+   "athlete": "Elaine Thompson-Herah",
    "noc": "JAM",
    "sex": "F",
-   "value": 10.89,
-   "medal": null
-  },
-  {
-   "athlete": "Daryll Neita",
-   "noc": "GBR",
-   "sex": "F",
-   "value": 10.92,
-   "medal": null
-  },
-  {
-   "athlete": "Melissa Jefferson",
-   "noc": "USA",
-   "sex": "F",
-   "value": 10.92,
-   "medal": "Bronze"
+   "value": 10.61,
+   "medal": "Gold",
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Shelly-Ann Fraser-Pryce",
    "noc": "JAM",
    "sex": "F",
-   "value": 10.92,
-   "medal": null
+   "value": 10.73,
+   "medal": "Silver",
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Audrey Leduc",
-   "noc": "CAN",
+   "athlete": "Shericka Jackson",
+   "noc": "JAM",
    "sex": "F",
-   "value": 10.95,
-   "medal": null
+   "value": 10.76,
+   "medal": "Bronze",
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Twanisha Terry",
-   "noc": "USA",
+   "athlete": "Marie-Josée Ta Lou-Smith",
+   "noc": "CIV",
    "sex": "F",
-   "value": 10.97,
-   "medal": null
+   "value": 10.78,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Ewa Swoboda",
-   "noc": "POL",
+   "athlete": "Ajla del Ponte",
+   "noc": "SUI",
    "sex": "F",
-   "value": 10.99,
-   "medal": null
+   "value": 10.91,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Mujinga Kambundji",
    "noc": "SUI",
    "sex": "F",
-   "value": 10.99,
-   "medal": null
+   "value": 10.95,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Dina Asher-Smith",
+   "athlete": "Daryll Neita",
    "noc": "GBR",
    "sex": "F",
-   "value": 11.01,
-   "medal": null
+   "value": 10.96,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Gina Bass",
-   "noc": "GAM",
+   "athlete": "Teahna Daniels",
+   "noc": "USA",
    "sex": "F",
-   "value": 11.01,
-   "medal": null
-  },
-  {
-   "athlete": "Gina Lückenkemper",
-   "noc": "GER",
-   "sex": "F",
-   "value": 11.08,
-   "medal": null
-  },
-  {
-   "athlete": "Zoe Hobbs",
-   "noc": "NZL",
-   "sex": "F",
-   "value": 11.08,
-   "medal": null
-  },
-  {
-   "athlete": "Boglárka Takács",
-   "noc": "HUN",
-   "sex": "F",
-   "value": 11.1,
-   "medal": null
-  },
-  {
-   "athlete": "Imani Lansiquot",
-   "noc": "GBR",
-   "sex": "F",
-   "value": 11.1,
-   "medal": null
-  },
-  {
-   "athlete": "Rani Rosius",
-   "noc": "BEL",
-   "sex": "F",
-   "value": 11.1,
-   "medal": null
-  },
-  {
-   "athlete": "Karolína Maňasová",
-   "noc": "CZE",
-   "sex": "F",
-   "value": 11.11,
-   "medal": null
-  },
-  {
-   "athlete": "Gladymar Torres",
-   "noc": "PUR",
-   "sex": "F",
-   "value": 11.12,
-   "medal": null
-  },
-  {
-   "athlete": "Gémima Joseph",
-   "noc": "FRA",
-   "sex": "F",
-   "value": 11.13,
-   "medal": null
-  },
-  {
-   "athlete": "Patrizia van der Weken",
-   "noc": "LUX",
-   "sex": "F",
-   "value": 11.13,
-   "medal": null
-  },
-  {
-   "athlete": "Maboundou Koné",
-   "noc": "CIV",
-   "sex": "F",
-   "value": 11.17,
-   "medal": null
-  },
-  {
-   "athlete": "Shashalee Forbes",
-   "noc": "JAM",
-   "sex": "F",
-   "value": 11.19,
-   "medal": null
-  },
-  {
-   "athlete": "Delphine Nkansa",
-   "noc": "BEL",
-   "sex": "F",
-   "value": 11.2,
-   "medal": null
-  },
-  {
-   "athlete": "Polyniki Emmanouilidou",
-   "noc": "GRE",
-   "sex": "F",
-   "value": 11.25,
-   "medal": null
-  },
-  {
-   "athlete": "Bree Masters",
-   "noc": "AUS",
-   "sex": "F",
-   "value": 11.26,
-   "medal": null
-  },
-  {
-   "athlete": "Julia Henriksson",
-   "noc": "SWE",
-   "sex": "F",
-   "value": 11.26,
-   "medal": null
-  },
-  {
-   "athlete": "Rosemary Chukwuma",
-   "noc": "NGR",
-   "sex": "F",
-   "value": 11.26,
-   "medal": null
-  },
-  {
-   "athlete": "Jacqueline Madogo",
-   "noc": "CAN",
-   "sex": "F",
-   "value": 11.27,
-   "medal": null
-  },
-  {
-   "athlete": "Leah Bertrand",
-   "noc": "TTO",
-   "sex": "F",
-   "value": 11.27,
-   "medal": null
-  },
-  {
-   "athlete": "Rebekka Haase",
-   "noc": "GER",
-   "sex": "F",
-   "value": 11.28,
-   "medal": null
-  },
-  {
-   "athlete": "Ella Connolly",
-   "noc": "AUS",
-   "sex": "F",
-   "value": 11.29,
-   "medal": null
-  },
-  {
-   "athlete": "Zaynab Dosso",
-   "noc": "ITA",
-   "sex": "F",
-   "value": 11.3,
-   "medal": null
-  },
-  {
-   "athlete": "Ana Carolina Azevedo",
-   "noc": "BRA",
-   "sex": "F",
-   "value": 11.32,
-   "medal": null
+   "value": 10.98,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Michelle-Lee Ahye",
    "noc": "TTO",
    "sex": "F",
-   "value": 11.33,
-   "medal": null
+   "value": 11.0,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Tima Godbless",
+   "athlete": "Nzubechi Grace Nwokocha",
    "noc": "NGR",
    "sex": "F",
-   "value": 11.33,
-   "medal": null
+   "value": 11.0,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Géraldine Frey",
-   "noc": "SUI",
+   "athlete": "Dina Asher-Smith",
+   "noc": "GBR",
    "sex": "F",
-   "value": 11.34,
-   "medal": null
+   "value": 11.05,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Natacha Ngoye Akamabi",
-   "noc": "CGO",
+   "athlete": "Alexandra Burghardt",
+   "noc": "GER",
    "sex": "F",
-   "value": 11.34,
-   "medal": null
+   "value": 11.07,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Salomé Kora",
-   "noc": "SUI",
+   "athlete": "Javianne Oliver",
+   "noc": "USA",
    "sex": "F",
-   "value": 11.35,
-   "medal": null
+   "value": 11.08,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Ángela Tenorio",
-   "noc": "ECU",
+   "athlete": "Jenna Prandini",
+   "noc": "USA",
    "sex": "F",
-   "value": 11.35,
-   "medal": null
+   "value": 11.11,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Joella Lloyd",
-   "noc": "ANT",
+   "athlete": "Gina Bass",
+   "noc": "GAM",
    "sex": "F",
-   "value": 11.37,
-   "medal": null
+   "value": 11.12,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Yunisleidy García",
-   "noc": "CUB",
+   "athlete": "Murielle Ahouré",
+   "noc": "CIV",
    "sex": "F",
-   "value": 11.37,
-   "medal": null
+   "value": 11.16,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Lorène Bazolo",
-   "noc": "POR",
+   "athlete": "Tatjana Pinto",
+   "noc": "GER",
    "sex": "F",
-   "value": 11.38,
-   "medal": null
+   "value": 11.16,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Cecilia Tamayo",
-   "noc": "MEX",
+   "athlete": "Crystal Emmanuel-Ahye",
+   "noc": "CAN",
    "sex": "F",
-   "value": 11.39,
-   "medal": null
-  },
-  {
-   "athlete": "Gorete Semedo",
-   "noc": "STP",
-   "sex": "F",
-   "value": 11.43,
-   "medal": null
-  },
-  {
-   "athlete": "Viktória Forster",
-   "noc": "SVK",
-   "sex": "F",
-   "value": 11.44,
-   "medal": null
+   "value": 11.18,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Ge Manqi",
    "noc": "CHN",
    "sex": "F",
-   "value": 11.45,
-   "medal": null
+   "value": 11.2,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Magdalena Stefanowicz",
-   "noc": "POL",
+   "athlete": "Khamica Bingham",
+   "noc": "CAN",
    "sex": "F",
-   "value": 11.47,
-   "medal": null
+   "value": 11.21,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Olivia Fotopoulou",
-   "noc": "CYP",
+   "athlete": "Salomé Kora",
+   "noc": "SUI",
    "sex": "F",
-   "value": 11.5,
-   "medal": null
+   "value": 11.25,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Farzaneh Fasihi",
-   "noc": "IRI",
+   "athlete": "Diana Vaisman",
+   "noc": "ISR",
    "sex": "F",
-   "value": 11.51,
-   "medal": null
+   "value": 11.27,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Alessandra Gasparelli",
-   "noc": "SMR",
+   "athlete": "Marije van Hunenstijn",
+   "noc": "NED",
    "sex": "F",
-   "value": 11.54,
-   "medal": null
+   "value": 11.27,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Asha Philip",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 11.3,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Lorène Bazolo",
+   "noc": "POR",
+   "sex": "F",
+   "value": 11.31,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "TyNia Gaither",
+   "noc": "BAH",
+   "sex": "F",
+   "value": 11.31,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Hana Basic",
+   "noc": "AUS",
+   "sex": "F",
+   "value": 11.32,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Rosângela Santos",
+   "noc": "BRA",
+   "sex": "F",
+   "value": 11.33,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Anna Bongiorni",
+   "noc": "ITA",
+   "sex": "F",
+   "value": 11.35,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Rhodah Njobvu",
+   "noc": "ZAM",
+   "sex": "F",
+   "value": 11.394,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Liang Xiaojing",
+   "noc": "CHN",
+   "sex": "F",
+   "value": 11.396,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Tristan Evelyn",
    "noc": "BAR",
    "sex": "F",
-   "value": 11.55,
-   "medal": null
+   "value": 11.42,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Lotta Kemppinen",
-   "noc": "FIN",
+   "athlete": "Maggie Barrie",
+   "noc": "SLE",
    "sex": "F",
-   "value": 11.56,
-   "medal": null
+   "value": 11.45,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Guadalupe Tórrez",
-   "noc": "BOL",
+   "athlete": "Rafaela Spanoudaki-Chatziriga",
+   "noc": "GRE",
    "sex": "F",
-   "value": 11.6,
-   "medal": null
+   "value": 11.45,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Leonie Beu",
-   "noc": "PNG",
+   "athlete": "Inna Eftimova",
+   "noc": "BUL",
    "sex": "F",
-   "value": 11.63,
-   "medal": null
+   "value": 11.46,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Shanti Pereira",
-   "noc": "SGP",
+   "athlete": "Krystsina Tsimanouskaya",
+   "noc": "BLR",
    "sex": "F",
-   "value": 11.63,
-   "medal": null
+   "value": 11.47,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Halle Hazzard",
-   "noc": "GRN",
+   "athlete": "Natacha Ngoye Akamabi",
+   "noc": "CGO",
    "sex": "F",
-   "value": 11.7,
-   "medal": null
+   "value": 11.47,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Zahria Allers-Liburd",
+   "athlete": "Kelly-Ann Baptiste",
+   "noc": "TTO",
+   "sex": "F",
+   "value": 11.48,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Wei Yongli",
+   "noc": "CHN",
+   "sex": "F",
+   "value": 11.48,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Jasmine Abrams",
+   "noc": "GUY",
+   "sex": "F",
+   "value": 11.49,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "María Isabel Pérez",
+   "noc": "ESP",
+   "sex": "F",
+   "value": 11.51,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Vittoria Fontana",
+   "noc": "ITA",
+   "sex": "F",
+   "value": 11.53,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Dutee Chand",
+   "noc": "IND",
+   "sex": "F",
+   "value": 11.54,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Joella Lloyd",
+   "noc": "ANT",
+   "sex": "F",
+   "value": 11.54,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Maja Mihalinec",
+   "noc": "SLO",
+   "sex": "F",
+   "value": 11.54,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Ángela Tenorio",
+   "noc": "ECU",
+   "sex": "F",
+   "value": 11.59,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Amya Clarke",
    "noc": "SKN",
    "sex": "F",
-   "value": 11.73,
-   "medal": null
-  },
-  {
-   "athlete": "Xenia Hiebert",
-   "noc": "PAR",
-   "sex": "F",
-   "value": 11.77,
-   "medal": null
+   "value": 11.67,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Asimenye Simwaka",
    "noc": "MAW",
    "sex": "F",
-   "value": 11.78,
-   "medal": null
+   "value": 11.68,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Trần Thị Nhi Yến",
-   "noc": "VIE",
+   "athlete": "Farzaneh Fasihi",
+   "noc": "IRI",
    "sex": "F",
-   "value": 11.79,
-   "medal": null
+   "value": 11.76,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Azreen Nabila Alias",
+   "noc": "MAS",
+   "sex": "F",
+   "value": 11.77,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Mudhawi Al-Shammari",
+   "noc": "KUW",
+   "sex": "F",
+   "value": 11.81,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Alvin Tehupeiory",
+   "noc": "INA",
+   "sex": "F",
+   "value": 11.89,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Carla Scicluna",
+   "noc": "MLT",
+   "sex": "F",
+   "value": 12.11,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Djénébou Danté",
+   "noc": "MLI",
+   "sex": "F",
+   "value": 12.12,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Hanna Barakat",
+   "noc": "PLE",
+   "sex": "F",
+   "value": 12.16,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Regine Tugade-Watson",
    "noc": "GUM",
    "sex": "F",
-   "value": 11.87,
-   "medal": null
+   "value": 12.17,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "María Alejandra Carmona",
-   "noc": "NCA",
-   "sex": "F",
-   "value": 11.88,
-   "medal": null
-  },
-  {
-   "athlete": "Zhang Bo-Ya",
-   "noc": "TPE",
-   "sex": "F",
-   "value": 11.88,
-   "medal": null
-  },
-  {
-   "athlete": "Mariandrée Chacón",
-   "noc": "GUA",
-   "sex": "F",
-   "value": 11.9,
-   "medal": null
-  },
-  {
-   "athlete": "Valenina Meredova",
-   "noc": "TKM",
-   "sex": "F",
-   "value": 11.95,
-   "medal": null
-  },
-  {
-   "athlete": "Safiatou Acquaviva",
-   "noc": "GUI",
-   "sex": "F",
-   "value": 11.97,
-   "medal": null
-  },
-  {
-   "athlete": "Destiny Smith-Barnett",
-   "noc": "LBR",
-   "sex": "F",
-   "value": 11.99,
-   "medal": null
-  },
-  {
-   "athlete": "Georgiana Sesay",
-   "noc": "SLE",
-   "sex": "F",
-   "value": 11.99,
-   "medal": null
-  },
-  {
-   "athlete": "Vitória Rosa",
-   "noc": "BRA",
-   "sex": "F",
-   "value": 12.02,
-   "medal": null
-  },
-  {
-   "athlete": "Thelma Davies",
-   "noc": "LBR",
-   "sex": "F",
-   "value": 12.05,
-   "medal": null
-  },
-  {
-   "athlete": "Samira Awali Boubacar",
-   "noc": "NIG",
-   "sex": "F",
-   "value": 12.06,
-   "medal": null
-  },
-  {
-   "athlete": "Naomi Akakpo",
-   "noc": "TOG",
-   "sex": "F",
-   "value": 12.34,
-   "medal": null
-  },
-  {
-   "athlete": "Lika Kharchilava",
-   "noc": "GEO",
-   "sex": "F",
-   "value": 12.37,
-   "medal": null
-  },
-  {
-   "athlete": "Marie-Charlotte Gastaud",
+   "athlete": "Charlotte Afriat",
    "noc": "MON",
    "sex": "F",
-   "value": 12.41,
-   "medal": null
-  },
-  {
-   "athlete": "Chloe David",
-   "noc": "VAN",
-   "sex": "F",
-   "value": 12.44,
-   "medal": null
-  },
-  {
-   "athlete": "Silina Pha Aphay",
-   "noc": "LAO",
-   "sex": "F",
-   "value": 12.45,
-   "medal": null
-  },
-  {
-   "athlete": "Faiqa Riaz",
-   "noc": "PAK",
-   "sex": "F",
-   "value": 12.49,
-   "medal": null
-  },
-  {
-   "athlete": "Shahd Ashraf",
-   "noc": "QAT",
-   "sex": "F",
-   "value": 12.53,
-   "medal": null
+   "value": 12.35,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Mazoon Al-Alawi",
    "noc": "OMA",
    "sex": "F",
-   "value": 12.58,
-   "medal": null
+   "value": 12.35,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Filomenaleonisa Iakopo",
-   "noc": "ASA",
+   "athlete": "Silina Pha Aphay",
+   "noc": "LAO",
    "sex": "F",
-   "value": 12.78,
-   "medal": null
+   "value": 12.41,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Alisar Youssef",
-   "noc": "SYR",
+   "athlete": "Aissata Denn Conte",
+   "noc": "GUI",
    "sex": "F",
-   "value": 12.93,
-   "medal": null
+   "value": 12.43,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Sydney Francisco",
-   "noc": "PLW",
+   "athlete": "Hsieh Hsi-En",
+   "noc": "TPE",
    "sex": "F",
-   "value": 13.15,
-   "medal": null
+   "value": 12.49,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Mariam Kareem",
-   "noc": "UAE",
+   "athlete": "Hadel Aboud",
+   "noc": "LBA",
    "sex": "F",
-   "value": 13.26,
-   "medal": null
+   "value": 12.7,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Sarswati Chaudhary",
+   "noc": "NEP",
+   "sex": "F",
+   "value": 12.91,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Bashair Al-Manwari",
+   "noc": "QAT",
+   "sex": "F",
+   "value": 13.12,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Kamia Yousufi",
    "noc": "AFG",
    "sex": "F",
-   "value": 13.42,
-   "medal": null
+   "value": 13.29,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Sefora Ada Eto",
+   "athlete": "Yasmeen Al-Dabbagh",
+   "noc": "KSA",
+   "sex": "F",
+   "value": 13.34,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Alba Mbo Nchama",
    "noc": "GEQ",
    "sex": "F",
-   "value": 13.63,
-   "medal": null
+   "value": 13.36,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Bouha Sidi",
-   "noc": "MTN",
+   "athlete": "Amed Elna",
+   "noc": "COM",
    "sex": "F",
-   "value": 13.71,
-   "medal": null
+   "value": 14.3,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Temalini Manatoa",
+   "athlete": "Matie Stanley",
    "noc": "TUV",
    "sex": "F",
-   "value": 14.04,
-   "medal": null
+   "value": 14.52,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Sharon Firisua",
-   "noc": "SOL",
+   "athlete": "Houleye Ba",
+   "noc": "MTN",
    "sex": "F",
-   "value": 14.31,
-   "medal": null
-  },
-  {
-   "athlete": "Noah Lyles",
-   "noc": "USA",
-   "sex": "M",
-   "value": 9.784,
-   "medal": "Gold"
-  },
-  {
-   "athlete": "Kishane Thompson",
-   "noc": "JAM",
-   "sex": "M",
-   "value": 9.789,
-   "medal": "Silver"
-  },
-  {
-   "athlete": "Fred Kerley",
-   "noc": "USA",
-   "sex": "M",
-   "value": 9.81,
-   "medal": "Bronze"
-  },
-  {
-   "athlete": "Oblique Seville",
-   "noc": "JAM",
-   "sex": "M",
-   "value": 9.81,
-   "medal": null
-  },
-  {
-   "athlete": "Akani Simbine",
-   "noc": "RSA",
-   "sex": "M",
-   "value": 9.82,
-   "medal": null
+   "value": 15.26,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Lamont Marcell Jacobs",
    "noc": "ITA",
    "sex": "M",
-   "value": 9.85,
-   "medal": null
+   "value": 9.8,
+   "medal": "Gold",
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Letsile Tebogo",
-   "noc": "BOT",
+   "athlete": "Su Bingtian",
+   "noc": "CHN",
    "sex": "M",
-   "value": 9.86,
-   "medal": null
+   "value": 9.827,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Kenny Bednarek",
+   "athlete": "Ronnie Baker",
    "noc": "USA",
    "sex": "M",
-   "value": 9.88,
-   "medal": null
+   "value": 9.829,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Benjamin Richardson",
-   "noc": "RSA",
+   "athlete": "Fred Kerley",
+   "noc": "USA",
    "sex": "M",
-   "value": 9.95,
-   "medal": null
-  },
-  {
-   "athlete": "Abdul Hakim Sani Brown",
-   "noc": "JPN",
-   "sex": "M",
-   "value": 9.96,
-   "medal": null
-  },
-  {
-   "athlete": "Louie Hinchliffe",
-   "noc": "GBR",
-   "sex": "M",
-   "value": 9.97,
-   "medal": null
+   "value": 9.84,
+   "medal": "Silver",
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Andre De Grasse",
    "noc": "CAN",
    "sex": "M",
-   "value": 9.98,
-   "medal": null
+   "value": 9.89,
+   "medal": "Bronze",
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Emmanuel Eseme",
-   "noc": "CMR",
+   "athlete": "Akani Simbine",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 9.9,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Enoch Adegoke",
+   "noc": "NGR",
    "sex": "M",
    "value": 9.98,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Zharnel Hughes",
    "noc": "GBR",
    "sex": "M",
-   "value": 10.01,
-   "medal": null
+   "value": 9.98,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Kayinsola Ajayi",
-   "noc": "NGR",
+   "athlete": "Trayvon Bromell",
+   "noc": "USA",
    "sex": "M",
-   "value": 10.02,
-   "medal": null
-  },
-  {
-   "athlete": "Shaun Maswanganyi",
-   "noc": "RSA",
-   "sex": "M",
-   "value": 10.02,
-   "medal": null
-  },
-  {
-   "athlete": "Abdul-Rasheed Saminu",
-   "noc": "GHA",
-   "sex": "M",
-   "value": 10.05,
-   "medal": null
-  },
-  {
-   "athlete": "Ackeem Blake",
-   "noc": "JAM",
-   "sex": "M",
-   "value": 10.06,
-   "medal": null
-  },
-  {
-   "athlete": "Benjamin Azamati-Kwaku",
-   "noc": "GHA",
-   "sex": "M",
-   "value": 10.08,
-   "medal": null
-  },
-  {
-   "athlete": "Emmanuel Matadi",
-   "noc": "LBR",
-   "sex": "M",
-   "value": 10.08,
-   "medal": null
-  },
-  {
-   "athlete": "Favour Ashe",
-   "noc": "NGR",
-   "sex": "M",
-   "value": 10.08,
-   "medal": null
+   "value": 9.996,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Ferdinand Omanyala",
    "noc": "KEN",
    "sex": "M",
-   "value": 10.08,
-   "medal": null
+   "value": 10.0,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Reynaldo Espinosa",
-   "noc": "CUB",
+   "athlete": "Rohan Browning",
+   "noc": "AUS",
    "sex": "M",
-   "value": 10.11,
-   "medal": null
+   "value": 10.01,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Chituru Ali",
+   "athlete": "Femi Ogunode",
+   "noc": "QAT",
+   "sex": "M",
+   "value": 10.02,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Gift Leotlela",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 10.03,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Oblique Seville",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 10.04,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Yohan Blake",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 10.06,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Jimmy Vicaut",
+   "noc": "FRA",
+   "sex": "M",
+   "value": 10.07,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Filippo Tortu",
    "noc": "ITA",
    "sex": "M",
+   "value": 10.1,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Shaun Maswanganyi",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 10.1,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Jason Rogers",
+   "noc": "SKN",
+   "sex": "M",
    "value": 10.12,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Puripol Boonson",
-   "noc": "THA",
+   "athlete": "Reece Prescod",
+   "noc": "GBR",
+   "sex": "M",
+   "value": 10.12,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Benjamin Azamati-Kwaku",
+   "noc": "GHA",
    "sex": "M",
    "value": 10.13,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Rikkoi Brathwaite",
-   "noc": "IVB",
+   "athlete": "Arthur Cissé",
+   "noc": "CIV",
    "sex": "M",
-   "value": 10.13,
-   "medal": null
+   "value": 10.15,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Joshua Hartmann",
-   "noc": "GER",
+   "athlete": "Ryota Yamagata",
+   "noc": "JPN",
    "sex": "M",
-   "value": 10.16,
-   "medal": null
+   "value": 10.15,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Usheoritse Itsekiri",
+   "noc": "NGR",
+   "sex": "M",
+   "value": 10.15,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Xie Zhenye",
    "noc": "CHN",
    "sex": "M",
    "value": 10.16,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Cejhae Greene",
-   "noc": "ANT",
-   "sex": "M",
-   "value": 10.17,
-   "medal": null
-  },
-  {
-   "athlete": "Duan Asemota",
-   "noc": "CAN",
-   "sex": "M",
-   "value": 10.17,
-   "medal": null
-  },
-  {
-   "athlete": "Ryuichiro Sakai",
-   "noc": "JPN",
-   "sex": "M",
-   "value": 10.17,
-   "medal": null
-  },
-  {
-   "athlete": "Felipe Bardi",
+   "athlete": "Paulo André",
    "noc": "BRA",
    "sex": "M",
+   "value": 10.17,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Wu Zhiqiang",
+   "noc": "CHN",
+   "sex": "M",
    "value": 10.18,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Hassan Taftian",
    "noc": "IRI",
    "sex": "M",
-   "value": 10.18,
-   "medal": null
-  },
-  {
-   "athlete": "Akihiro Higashida",
-   "noc": "JPN",
-   "sex": "M",
    "value": 10.19,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Gary Noa Bibi",
-   "noc": "MRI",
-   "sex": "M",
-   "value": 10.19,
-   "medal": null
-  },
-  {
-   "athlete": "Joshua Azzopardi",
-   "noc": "AUS",
+   "athlete": "Kojo Musah",
+   "noc": "DEN",
    "sex": "M",
    "value": 10.2,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Ebrima Camara",
-   "noc": "GAM",
+   "athlete": "Yang Chun-Han",
+   "noc": "TPE",
    "sex": "M",
    "value": 10.21,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Owen Ansah",
-   "noc": "GER",
+   "athlete": "Shuhei Tada",
+   "noc": "JPN",
    "sex": "M",
    "value": 10.22,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Davonte Howell",
-   "noc": "CAY",
+   "athlete": "Yuki Koike",
+   "noc": "JPN",
    "sex": "M",
-   "value": 10.232,
-   "medal": null
+   "value": 10.22,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Henrik Larsson",
-   "noc": "SWE",
-   "sex": "M",
-   "value": 10.233,
-   "medal": null
-  },
-  {
-   "athlete": "Wanya McCoy",
-   "noc": "BAH",
+   "athlete": "Rodrigo do Nascimento",
+   "noc": "BRA",
    "sex": "M",
    "value": 10.24,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Ali Anwar Al-Balushi",
-   "noc": "OMA",
+   "athlete": "Emmanuel Matadi",
+   "noc": "LBR",
    "sex": "M",
-   "value": 10.26,
-   "medal": null
+   "value": 10.245,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
-   "athlete": "Christopher Borzor",
-   "noc": "HAI",
+   "athlete": "Cejhae Greene",
+   "noc": "ANT",
+   "sex": "M",
+   "value": 10.249,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Jak Ali Harvey",
+   "noc": "TUR",
+   "sex": "M",
+   "value": 10.25,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Felipe Bardi",
+   "noc": "BRA",
    "sex": "M",
    "value": 10.26,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
   },
   {
    "athlete": "Lalu Muhammad Zohri",
    "noc": "INA",
    "sex": "M",
    "value": 10.26,
-   "medal": null
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Barakat Al-Harthi",
+   "noc": "OMA",
+   "sex": "M",
+   "value": 10.27,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Silvan Wicki",
+   "noc": "SUI",
+   "sex": "M",
+   "value": 10.28,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Emanuel Archibald",
+   "noc": "GUY",
+   "sex": "M",
+   "value": 10.3,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Ngoni Makusha",
+   "noc": "ZIM",
+   "sex": "M",
+   "value": 10.32,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Yupun Abeykoon",
+   "noc": "SRI",
+   "sex": "M",
+   "value": 10.32,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Dorian Keletela",
+   "noc": "EOR",
+   "sex": "M",
+   "value": 10.33,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Ebrima Camara",
+   "noc": "GAM",
+   "sex": "M",
+   "value": 10.33,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Samson Colebrooke",
+   "noc": "BAH",
+   "sex": "M",
+   "value": 10.33,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Carlos Nascimento",
+   "noc": "POR",
+   "sex": "M",
+   "value": 10.37,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Ján Volko",
+   "noc": "SVK",
+   "sex": "M",
+   "value": 10.4,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Kemar Hyman",
+   "noc": "CAY",
+   "sex": "M",
+   "value": 10.41,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Gavin Smellie",
+   "noc": "CAN",
+   "sex": "M",
+   "value": 10.44,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Bismark Boateng",
+   "noc": "CAN",
+   "sex": "M",
+   "value": 10.47,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Emre Zafer Barnes",
+   "noc": "TUR",
+   "sex": "M",
+   "value": 10.47,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Fabrice Dabla",
+   "noc": "TOG",
+   "sex": "M",
+   "value": 10.57,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Banuve, Ratu Tabakaucoro",
+   "noc": "FIJ",
+   "sex": "M",
+   "value": 10.581,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Mohamed Al-Hammadi",
+   "noc": "UAE",
+   "sex": "M",
+   "value": 10.581,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Guy Maganga Gorra",
+   "noc": "GAB",
+   "sex": "M",
+   "value": 10.61,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Yeykell Romero",
+   "noc": "NCA",
+   "sex": "M",
+   "value": 10.62,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Oliver Mwimba",
+   "noc": "COD",
+   "sex": "M",
+   "value": 10.63,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Arturo Rojas",
+   "noc": "BOL",
+   "sex": "M",
+   "value": 10.64,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Ildar Akhmadiev",
+   "noc": "TJK",
+   "sex": "M",
+   "value": 10.66,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Didier Kiki",
+   "noc": "BEN",
+   "sex": "M",
+   "value": 10.69,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Hassan Saaid",
+   "noc": "MDV",
+   "sex": "M",
+   "value": 10.7,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Badamassi Saguirou",
+   "noc": "NIG",
+   "sex": "M",
+   "value": 10.87,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Shaun Gill",
+   "noc": "BIZ",
+   "sex": "M",
+   "value": 10.88,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Jonah Harris",
+   "noc": "NRO",
+   "sex": "M",
+   "value": 11.01,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Pen Sokong",
+   "noc": "CAM",
+   "sex": "M",
+   "value": 11.02,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Sha Mahmood Noor Zahi",
+   "noc": "AFG",
+   "sex": "M",
+   "value": 11.04,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Ronald Fotofili",
+   "noc": "TGA",
+   "sex": "M",
+   "value": 11.19,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Lataisi Mwea",
+   "noc": "KIR",
+   "sex": "M",
+   "value": 11.25,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Scott James Fiti",
+   "noc": "FSM",
+   "sex": "M",
+   "value": 11.25,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Nathan Crumpton",
+   "noc": "ASA",
+   "sex": "M",
+   "value": 11.27,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Seco Camará",
+   "noc": "GBS",
+   "sex": "M",
+   "value": 11.33,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Adrian Ililau",
+   "noc": "PLW",
+   "sex": "M",
+   "value": 11.414,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Karalo Maibuca",
+   "noc": "TUV",
+   "sex": "M",
+   "value": 11.418,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Mario Burke",
+   "noc": "BAR",
+   "sex": "M",
+   "value": 15.81,
+   "medal": null,
+   "year": 2020,
+   "games": "2020 Summer Olympics"
+  },
+  {
+   "athlete": "Julien Alfred",
+   "noc": "LCA",
+   "sex": "F",
+   "value": 10.72,
+   "medal": "Gold",
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Marie-Josée Ta Lou-Smith",
+   "noc": "CIV",
+   "sex": "F",
+   "value": 10.87,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Sha'Carri Richardson",
+   "noc": "USA",
+   "sex": "F",
+   "value": 10.87,
+   "medal": "Silver",
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Tia Clayton",
+   "noc": "JAM",
+   "sex": "F",
+   "value": 10.89,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Daryll Neita",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 10.92,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Melissa Jefferson",
+   "noc": "USA",
+   "sex": "F",
+   "value": 10.92,
+   "medal": "Bronze",
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Shelly-Ann Fraser-Pryce",
+   "noc": "JAM",
+   "sex": "F",
+   "value": 10.92,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Audrey Leduc",
+   "noc": "CAN",
+   "sex": "F",
+   "value": 10.95,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Twanisha Terry",
+   "noc": "USA",
+   "sex": "F",
+   "value": 10.97,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ewa Swoboda",
+   "noc": "POL",
+   "sex": "F",
+   "value": 10.99,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Mujinga Kambundji",
+   "noc": "SUI",
+   "sex": "F",
+   "value": 10.99,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Dina Asher-Smith",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 11.01,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Gina Bass",
+   "noc": "GAM",
+   "sex": "F",
+   "value": 11.01,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Gina Lückenkemper",
+   "noc": "GER",
+   "sex": "F",
+   "value": 11.08,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Zoe Hobbs",
+   "noc": "NZL",
+   "sex": "F",
+   "value": 11.08,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Boglárka Takács",
+   "noc": "HUN",
+   "sex": "F",
+   "value": 11.1,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Imani Lansiquot",
+   "noc": "GBR",
+   "sex": "F",
+   "value": 11.1,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Rani Rosius",
+   "noc": "BEL",
+   "sex": "F",
+   "value": 11.1,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Karolína Maňasová",
+   "noc": "CZE",
+   "sex": "F",
+   "value": 11.11,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Gladymar Torres",
+   "noc": "PUR",
+   "sex": "F",
+   "value": 11.12,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Gémima Joseph",
+   "noc": "FRA",
+   "sex": "F",
+   "value": 11.13,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Patrizia van der Weken",
+   "noc": "LUX",
+   "sex": "F",
+   "value": 11.13,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Maboundou Koné",
+   "noc": "CIV",
+   "sex": "F",
+   "value": 11.17,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Shashalee Forbes",
+   "noc": "JAM",
+   "sex": "F",
+   "value": 11.19,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Delphine Nkansa",
+   "noc": "BEL",
+   "sex": "F",
+   "value": 11.2,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Polyniki Emmanouilidou",
+   "noc": "GRE",
+   "sex": "F",
+   "value": 11.25,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Bree Masters",
+   "noc": "AUS",
+   "sex": "F",
+   "value": 11.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Julia Henriksson",
+   "noc": "SWE",
+   "sex": "F",
+   "value": 11.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Rosemary Chukwuma",
+   "noc": "NGR",
+   "sex": "F",
+   "value": 11.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Jacqueline Madogo",
+   "noc": "CAN",
+   "sex": "F",
+   "value": 11.27,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Leah Bertrand",
+   "noc": "TTO",
+   "sex": "F",
+   "value": 11.27,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Rebekka Haase",
+   "noc": "GER",
+   "sex": "F",
+   "value": 11.28,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ella Connolly",
+   "noc": "AUS",
+   "sex": "F",
+   "value": 11.29,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Zaynab Dosso",
+   "noc": "ITA",
+   "sex": "F",
+   "value": 11.3,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ana Carolina Azevedo",
+   "noc": "BRA",
+   "sex": "F",
+   "value": 11.32,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Michelle-Lee Ahye",
+   "noc": "TTO",
+   "sex": "F",
+   "value": 11.33,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Tima Godbless",
+   "noc": "NGR",
+   "sex": "F",
+   "value": 11.33,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Géraldine Frey",
+   "noc": "SUI",
+   "sex": "F",
+   "value": 11.34,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Natacha Ngoye Akamabi",
+   "noc": "CGO",
+   "sex": "F",
+   "value": 11.34,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Salomé Kora",
+   "noc": "SUI",
+   "sex": "F",
+   "value": 11.35,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ángela Tenorio",
+   "noc": "ECU",
+   "sex": "F",
+   "value": 11.35,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Joella Lloyd",
+   "noc": "ANT",
+   "sex": "F",
+   "value": 11.37,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Yunisleidy García",
+   "noc": "CUB",
+   "sex": "F",
+   "value": 11.37,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Lorène Bazolo",
+   "noc": "POR",
+   "sex": "F",
+   "value": 11.38,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Cecilia Tamayo",
+   "noc": "MEX",
+   "sex": "F",
+   "value": 11.39,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Gorete Semedo",
+   "noc": "STP",
+   "sex": "F",
+   "value": 11.43,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Viktória Forster",
+   "noc": "SVK",
+   "sex": "F",
+   "value": 11.44,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ge Manqi",
+   "noc": "CHN",
+   "sex": "F",
+   "value": 11.45,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Magdalena Stefanowicz",
+   "noc": "POL",
+   "sex": "F",
+   "value": 11.47,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Olivia Fotopoulou",
+   "noc": "CYP",
+   "sex": "F",
+   "value": 11.5,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Farzaneh Fasihi",
+   "noc": "IRI",
+   "sex": "F",
+   "value": 11.51,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Alessandra Gasparelli",
+   "noc": "SMR",
+   "sex": "F",
+   "value": 11.54,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Tristan Evelyn",
+   "noc": "BAR",
+   "sex": "F",
+   "value": 11.55,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Lotta Kemppinen",
+   "noc": "FIN",
+   "sex": "F",
+   "value": 11.56,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Guadalupe Tórrez",
+   "noc": "BOL",
+   "sex": "F",
+   "value": 11.6,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Leonie Beu",
+   "noc": "PNG",
+   "sex": "F",
+   "value": 11.63,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Shanti Pereira",
+   "noc": "SGP",
+   "sex": "F",
+   "value": 11.63,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Halle Hazzard",
+   "noc": "GRN",
+   "sex": "F",
+   "value": 11.7,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Zahria Allers-Liburd",
+   "noc": "SKN",
+   "sex": "F",
+   "value": 11.73,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Xenia Hiebert",
+   "noc": "PAR",
+   "sex": "F",
+   "value": 11.77,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Asimenye Simwaka",
+   "noc": "MAW",
+   "sex": "F",
+   "value": 11.78,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Trần Thị Nhi Yến",
+   "noc": "VIE",
+   "sex": "F",
+   "value": 11.79,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Regine Tugade-Watson",
+   "noc": "GUM",
+   "sex": "F",
+   "value": 11.87,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "María Alejandra Carmona",
+   "noc": "NCA",
+   "sex": "F",
+   "value": 11.88,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Zhang Bo-Ya",
+   "noc": "TPE",
+   "sex": "F",
+   "value": 11.88,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Mariandrée Chacón",
+   "noc": "GUA",
+   "sex": "F",
+   "value": 11.9,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Valenina Meredova",
+   "noc": "TKM",
+   "sex": "F",
+   "value": 11.95,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Safiatou Acquaviva",
+   "noc": "GUI",
+   "sex": "F",
+   "value": 11.97,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Destiny Smith-Barnett",
+   "noc": "LBR",
+   "sex": "F",
+   "value": 11.99,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Georgiana Sesay",
+   "noc": "SLE",
+   "sex": "F",
+   "value": 11.99,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Vitória Rosa",
+   "noc": "BRA",
+   "sex": "F",
+   "value": 12.02,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Thelma Davies",
+   "noc": "LBR",
+   "sex": "F",
+   "value": 12.05,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Samira Awali Boubacar",
+   "noc": "NIG",
+   "sex": "F",
+   "value": 12.06,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Naomi Akakpo",
+   "noc": "TOG",
+   "sex": "F",
+   "value": 12.34,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Lika Kharchilava",
+   "noc": "GEO",
+   "sex": "F",
+   "value": 12.37,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Marie-Charlotte Gastaud",
+   "noc": "MON",
+   "sex": "F",
+   "value": 12.41,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Chloe David",
+   "noc": "VAN",
+   "sex": "F",
+   "value": 12.44,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Silina Pha Aphay",
+   "noc": "LAO",
+   "sex": "F",
+   "value": 12.45,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Faiqa Riaz",
+   "noc": "PAK",
+   "sex": "F",
+   "value": 12.49,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Shahd Ashraf",
+   "noc": "QAT",
+   "sex": "F",
+   "value": 12.53,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Mazoon Al-Alawi",
+   "noc": "OMA",
+   "sex": "F",
+   "value": 12.58,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Filomenaleonisa Iakopo",
+   "noc": "ASA",
+   "sex": "F",
+   "value": 12.78,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Alisar Youssef",
+   "noc": "SYR",
+   "sex": "F",
+   "value": 12.93,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Sydney Francisco",
+   "noc": "PLW",
+   "sex": "F",
+   "value": 13.15,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Mariam Kareem",
+   "noc": "UAE",
+   "sex": "F",
+   "value": 13.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Kamia Yousufi",
+   "noc": "AFG",
+   "sex": "F",
+   "value": 13.42,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Sefora Ada Eto",
+   "noc": "GEQ",
+   "sex": "F",
+   "value": 13.63,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Bouha Sidi",
+   "noc": "MTN",
+   "sex": "F",
+   "value": 13.71,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Temalini Manatoa",
+   "noc": "TUV",
+   "sex": "F",
+   "value": 14.04,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Sharon Firisua",
+   "noc": "SOL",
+   "sex": "F",
+   "value": 14.31,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Noah Lyles",
+   "noc": "USA",
+   "sex": "M",
+   "value": 9.784,
+   "medal": "Gold",
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Kishane Thompson",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 9.789,
+   "medal": "Silver",
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Fred Kerley",
+   "noc": "USA",
+   "sex": "M",
+   "value": 9.81,
+   "medal": "Bronze",
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Oblique Seville",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 9.81,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Akani Simbine",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 9.82,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Lamont Marcell Jacobs",
+   "noc": "ITA",
+   "sex": "M",
+   "value": 9.85,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Letsile Tebogo",
+   "noc": "BOT",
+   "sex": "M",
+   "value": 9.86,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Kenny Bednarek",
+   "noc": "USA",
+   "sex": "M",
+   "value": 9.88,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Benjamin Richardson",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 9.95,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Abdul Hakim Sani Brown",
+   "noc": "JPN",
+   "sex": "M",
+   "value": 9.96,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Louie Hinchliffe",
+   "noc": "GBR",
+   "sex": "M",
+   "value": 9.97,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Andre De Grasse",
+   "noc": "CAN",
+   "sex": "M",
+   "value": 9.98,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Emmanuel Eseme",
+   "noc": "CMR",
+   "sex": "M",
+   "value": 9.98,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Zharnel Hughes",
+   "noc": "GBR",
+   "sex": "M",
+   "value": 10.01,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Kayinsola Ajayi",
+   "noc": "NGR",
+   "sex": "M",
+   "value": 10.02,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Shaun Maswanganyi",
+   "noc": "RSA",
+   "sex": "M",
+   "value": 10.02,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Abdul-Rasheed Saminu",
+   "noc": "GHA",
+   "sex": "M",
+   "value": 10.05,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ackeem Blake",
+   "noc": "JAM",
+   "sex": "M",
+   "value": 10.06,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Benjamin Azamati-Kwaku",
+   "noc": "GHA",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Emmanuel Matadi",
+   "noc": "LBR",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Favour Ashe",
+   "noc": "NGR",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ferdinand Omanyala",
+   "noc": "KEN",
+   "sex": "M",
+   "value": 10.08,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Reynaldo Espinosa",
+   "noc": "CUB",
+   "sex": "M",
+   "value": 10.11,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Chituru Ali",
+   "noc": "ITA",
+   "sex": "M",
+   "value": 10.12,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Puripol Boonson",
+   "noc": "THA",
+   "sex": "M",
+   "value": 10.13,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Rikkoi Brathwaite",
+   "noc": "IVB",
+   "sex": "M",
+   "value": 10.13,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Joshua Hartmann",
+   "noc": "GER",
+   "sex": "M",
+   "value": 10.16,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Xie Zhenye",
+   "noc": "CHN",
+   "sex": "M",
+   "value": 10.16,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Cejhae Greene",
+   "noc": "ANT",
+   "sex": "M",
+   "value": 10.17,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Duan Asemota",
+   "noc": "CAN",
+   "sex": "M",
+   "value": 10.17,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ryuichiro Sakai",
+   "noc": "JPN",
+   "sex": "M",
+   "value": 10.17,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Felipe Bardi",
+   "noc": "BRA",
+   "sex": "M",
+   "value": 10.18,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Hassan Taftian",
+   "noc": "IRI",
+   "sex": "M",
+   "value": 10.18,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Akihiro Higashida",
+   "noc": "JPN",
+   "sex": "M",
+   "value": 10.19,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Gary Noa Bibi",
+   "noc": "MRI",
+   "sex": "M",
+   "value": 10.19,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Joshua Azzopardi",
+   "noc": "AUS",
+   "sex": "M",
+   "value": 10.2,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ebrima Camara",
+   "noc": "GAM",
+   "sex": "M",
+   "value": 10.21,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Owen Ansah",
+   "noc": "GER",
+   "sex": "M",
+   "value": 10.22,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Davonte Howell",
+   "noc": "CAY",
+   "sex": "M",
+   "value": 10.232,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Henrik Larsson",
+   "noc": "SWE",
+   "sex": "M",
+   "value": 10.233,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Wanya McCoy",
+   "noc": "BAH",
+   "sex": "M",
+   "value": 10.24,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Ali Anwar Al-Balushi",
+   "noc": "OMA",
+   "sex": "M",
+   "value": 10.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Christopher Borzor",
+   "noc": "HAI",
+   "sex": "M",
+   "value": 10.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
+  },
+  {
+   "athlete": "Lalu Muhammad Zohri",
+   "noc": "INA",
+   "sex": "M",
+   "value": 10.26,
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Rohan Browning",
    "noc": "AUS",
    "sex": "M",
    "value": 10.29,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Ronal Longa",
    "noc": "COL",
    "sex": "M",
    "value": 10.29,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Arthur Cissé",
    "noc": "CIV",
    "sex": "M",
    "value": 10.31,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Devin Augustine",
    "noc": "TTO",
    "sex": "M",
    "value": 10.31,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Marcos dos Santos",
    "noc": "ANG",
    "sex": "M",
    "value": 10.31,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Terrence Jones",
    "noc": "BAH",
    "sex": "M",
    "value": 10.31,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Naquille Harris",
    "noc": "SKN",
    "sex": "M",
    "value": 10.33,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Arturo Deliser",
    "noc": "PAN",
    "sex": "M",
    "value": 10.34,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Kayhan Özer",
    "noc": "TUR",
    "sex": "M",
    "value": 10.34,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Erik Cardoso",
    "noc": "BRA",
    "sex": "M",
    "value": 10.344,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Jhonny Rentería",
    "noc": "COL",
    "sex": "M",
    "value": 10.38,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Sibusiso Matsenjwa",
    "noc": "SWZ",
    "sex": "M",
    "value": 10.39,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Simon Hansen",
    "noc": "DEN",
    "sex": "M",
    "value": 10.39,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Emanuel Archibald",
    "noc": "GUY",
    "sex": "M",
    "value": 10.4,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "José González",
    "noc": "DOM",
    "sex": "M",
    "value": 10.4,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Muhammad Azeem Fahmi",
    "noc": "MAS",
    "sex": "M",
    "value": 10.42,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Marc Brian Louis",
    "noc": "SGP",
    "sex": "M",
    "value": 10.43,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Hachim Maaroufou",
    "noc": "COM",
    "sex": "M",
    "value": 10.44,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Paulo André",
    "noc": "BRA",
    "sex": "M",
    "value": 10.46,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Taha Hussein Yaseen",
    "noc": "IRQ",
    "sex": "M",
    "value": 10.5,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Dylan Sicobo",
    "noc": "SEY",
    "sex": "M",
    "value": 10.51,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Ibadulla Adam",
    "noc": "MDV",
    "sex": "M",
    "value": 10.55,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Dorian Keletela",
    "noc": "EOR",
    "sex": "M",
    "value": 10.58,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Markus Fuchs",
    "noc": "AUT",
    "sex": "M",
    "value": 10.59,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Wissy Frank Hoye",
    "noc": "GAB",
    "sex": "M",
    "value": 10.59,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Franko Burraj",
    "noc": "ALB",
    "sex": "M",
    "value": 10.596,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Favoris Muzrapov",
    "noc": "TJK",
    "sex": "M",
    "value": 10.597,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Felix Diu",
    "noc": "HKG",
    "sex": "M",
    "value": 10.62,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Jalen Lisse",
    "noc": "SUR",
    "sex": "M",
    "value": 10.64,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Sha Mahmood Noor Zahi",
    "noc": "AFG",
    "sex": "M",
    "value": 10.64,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Fodé Sissoko",
    "noc": "MLI",
    "sex": "M",
    "value": 10.66,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Beppe Grillo",
    "noc": "MLT",
    "sex": "M",
    "value": 10.69,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Imranur Rahman",
    "noc": "BAN",
    "sex": "M",
    "value": 10.727,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Waisake Tewa",
    "noc": "FIJ",
    "sex": "M",
    "value": 10.729,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Didier Kiki",
    "noc": "BEN",
    "sex": "M",
    "value": 10.755,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Hervé Toumandji",
    "noc": "CAF",
    "sex": "M",
    "value": 10.76,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Melique García",
    "noc": "HON",
    "sex": "M",
    "value": 10.76,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Seco Camará",
    "noc": "GBS",
    "sex": "M",
    "value": 10.76,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Rija Vatomanga Gardiner",
    "noc": "MAD",
    "sex": "M",
    "value": 10.82,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Joseph Green",
    "noc": "GUM",
    "sex": "M",
    "value": 10.85,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Muhammad Ar-Rasyid",
    "noc": "BRU",
    "sex": "M",
    "value": 10.86,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Winzar Kakiouea",
    "noc": "NRO",
    "sex": "M",
    "value": 11.15,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Shaun Gill",
    "noc": "BIZ",
    "sex": "M",
    "value": 11.17,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Kenaz Kaniwete",
    "noc": "KIR",
    "sex": "M",
    "value": 11.29,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "William Reed",
    "noc": "MHL",
    "sex": "M",
    "value": 11.29,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Karalo Maibuca",
    "noc": "TUV",
    "sex": "M",
    "value": 11.3,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Manuel Ataíde",
    "noc": "TLS",
    "sex": "M",
    "value": 11.35,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Oliwer Wdowik",
    "noc": "POL",
    "sex": "M",
    "value": 11.53,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Samer Al-Yafaee",
    "noc": "YEM",
    "sex": "M",
    "value": 11.54,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Scott James Fiti",
    "noc": "FSM",
    "sex": "M",
    "value": 11.61,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Remigio Santander Villarubia",
    "noc": "GEQ",
    "sex": "M",
    "value": 11.65,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Darko Pešić",
    "noc": "MNE",
    "sex": "M",
    "value": 11.85,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Ahmed Essabai",
    "noc": "LBA",
    "sex": "M",
    "value": 11.89,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   },
   {
    "athlete": "Maleselo Fufofuka",
    "noc": "TGA",
    "sex": "M",
    "value": 12.11,
-   "medal": null
+   "medal": null,
+   "year": 2024,
+   "games": "2024 Summer Olympics"
   }
  ]
 }
